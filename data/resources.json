@@ -1,14 +1,14 @@
 {
-  "generated_on": "2026-11-20",
+  "generated_on": "2026-12-05",
   "summary": {
-    "unique_method_papers": 402,
-    "categorized_method_entries": 406,
+    "unique_method_papers": 471,
+    "categorized_method_entries": 475,
     "unique_perspective_papers": 2,
     "categorized_perspective_entries": 2,
     "unique_survey_papers": 16,
     "categorized_survey_entries": 16,
-    "unique_resources": 236,
-    "categorized_resource_entries": 236
+    "unique_resources": 268,
+    "categorized_resource_entries": 268
   },
   "method_papers": {
     "Visual Appearance": {
@@ -255,6 +255,21 @@
         }
       ],
       "Discriminative Identity Understanding": [
+        {
+          "bibkey": "supp_phalp_2026",
+          "name": "PHALP++",
+          "title": "Remembering Faces for Long-Range Human Tracking",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.04681",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            4681
+          ]
+        },
         {
           "bibkey": "su2026sapiensid",
           "name": "SapiensID 2.0",
@@ -758,6 +773,205 @@
     },
     "Spatial Geometry": {
       "Structured Geometry Modeling": [
+        {
+          "bibkey": "supp_tachinpose_vet_2026",
+          "name": "TachinPose-VET",
+          "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.04906",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://tachintech.github.io/TachinPose-VET/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            4906
+          ]
+        },
+        {
+          "bibkey": "supp_egom3_2026",
+          "name": "EgoM3",
+          "title": "EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.38950",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://shigurex.github.io/egom3/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            38950
+          ]
+        },
+        {
+          "bibkey": "supp_movelo_2026",
+          "name": "MoVelo",
+          "title": "MoVelo: World-Grounded Human Motion Recovery with Feedback from Conditional Velocity Field",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.37331",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://dali936.github.io/Movelo-page/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            37331
+          ]
+        },
+        {
+          "bibkey": "supp_handquery_2026",
+          "name": "HandQuery",
+          "title": "HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36369",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://reconworldlab.github.io/handquery/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/ReconWorldLab/handquery"
+            },
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/ReconWorldLab/HandQuery"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36369
+          ]
+        },
+        {
+          "bibkey": "supp_stereohand_2026",
+          "name": "StereoHand",
+          "title": "StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36203",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://stereohand.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/stereohand/StereoHand"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36203
+          ]
+        },
+        {
+          "bibkey": "supp_scalecurve_2026",
+          "name": "ScaleCurve",
+          "title": "ScaleCurve: From Constant Scale to Consistent Motion for World-Space Human Mesh Recovery",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34005",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34005
+          ]
+        },
+        {
+          "bibkey": "supp_memhand_2026",
+          "name": "MemHand",
+          "title": "MemHand: Memory-Enhanced World-Space Hand Motion Reconstruction from Egocentric Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32876",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://irmvlab.github.io/memhand.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/IRMVLab/MemHand"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32876
+          ]
+        },
+        {
+          "bibkey": "supp_vidihand2_2026",
+          "name": "ViDiHand2",
+          "title": "ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.30597",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://vidihand2.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/NTUYWANG103/ViDiHand"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            30597
+          ]
+        },
+        {
+          "bibkey": "supp_cadence_2026",
+          "name": "CADENCE",
+          "title": "CADENCE: Temporally Coherent Whole-Body Human Mesh Recovery that Preserves Expressive Hand Motion",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.26783",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://keniel123.github.io/cadence/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/keniel123/cadence"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            26783
+          ]
+        },
         {
           "bibkey": "supp_body_of_evidence_2026",
           "name": "BoE (Body of Evidence)",
@@ -1445,6 +1659,125 @@
       ],
       "Renderable Avatar Modeling": [
         {
+          "bibkey": "supp_animatable_pifu_2026",
+          "name": "Animatable-PIFu",
+          "title": "Animatable-PIFu: Large-scale Latent Diffusion for Animatable Reconstruction of Clothed Humans from a Single Image",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.00627",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            627
+          ]
+        },
+        {
+          "bibkey": "supp_unifos_2026",
+          "name": "UniFoS",
+          "title": "UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.37087",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://shunyuanzheng.github.io/UniFoS"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            37087
+          ]
+        },
+        {
+          "bibkey": "supp_luxavatar_2026",
+          "name": "LuxAvatar",
+          "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34940",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://sypj-98.github.io/luxavatar/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34940
+          ]
+        },
+        {
+          "bibkey": "supp_head_anything_2026",
+          "name": "Head Anything",
+          "title": "Head Anything: Correspondence-Guided Joint Generation of 3D Heads from Few Images",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.31143",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://kocasariumut.github.io/HeadAnything/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/kocasariumut/HeadAnything"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            31143
+          ]
+        },
+        {
+          "bibkey": "supp_holosplat_2026",
+          "name": "HoloSplat",
+          "title": "HoloSplat: Real-Time Token Streaming for Feed-Forward Human Reconstruction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.31140",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://heaticy.github.io/HoloSplat/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            31140
+          ]
+        },
+        {
+          "bibkey": "supp_avataranyone_2026",
+          "name": "AvatarAnyone",
+          "title": "AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.30777",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://miraymen.github.io/avataranyone/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            30777
+          ]
+        },
+        {
           "bibkey": "supp_instanthand_2026",
           "name": "InstantHand",
           "title": "InstantHand: Feed-Forward 3D Gaussian Splatting for Animatable Hand Avatar Reconstruction from a Single Image",
@@ -1948,6 +2281,245 @@
     },
     "Kinematic Dynamics": {
       "Scalable Motion Modeling": [
+        {
+          "bibkey": "supp_evegoimu_2026",
+          "name": "EvEgoIMU",
+          "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.06320",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://wataru823.github.io/EvEgoIMU/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            6320
+          ]
+        },
+        {
+          "bibkey": "supp_poseforce_manybody_2026",
+          "name": "PoseForce (ManyBody)",
+          "title": "ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.00865",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            865
+          ]
+        },
+        {
+          "bibkey": "supp_hit_2026",
+          "name": "HiT",
+          "title": "HiT: Human Inertial Transformer",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36562",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36562
+          ]
+        },
+        {
+          "bibkey": "supp_contexthands_2026",
+          "name": "ContextHands",
+          "title": "ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34027",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34027
+          ]
+        },
+        {
+          "bibkey": "supp_mosk_2026",
+          "name": "MoSk",
+          "title": "MoSk: A Unified Motion-Skeleton Foundation Model for Human Motion Understanding and Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34022",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://kaist-viclab.github.io/MoSk_site/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/KAIST-VICLab/MoSk"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34022
+          ]
+        },
+        {
+          "bibkey": "supp_motionode_2026",
+          "name": "MotionODE",
+          "title": "MotionODE: Enhancing Autoregressive Text-to-Motion Generation with Continuous-Depth Modeling",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.33826",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            33826
+          ]
+        },
+        {
+          "bibkey": "supp_mmotion_2026",
+          "name": "MMotion",
+          "title": "MMotion: Collaborative Cross-Scale Memory for Text-to-Motion Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.33819",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            33819
+          ]
+        },
+        {
+          "bibkey": "supp_cosmo_2026",
+          "name": "CoSMo",
+          "title": "CoSMo: A Compact Spectral Space of Body Motion in Video",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.33296",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://cosmospectral.github.io/cosmo/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            33296
+          ]
+        },
+        {
+          "bibkey": "supp_minpair_2026",
+          "name": "MinPair",
+          "title": "MinPair: Measured Minimal Pairs for Fine-Grained Control in Text-to-Motion Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32549",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32549
+          ]
+        },
+        {
+          "bibkey": "supp_setcon_2026",
+          "name": "SetCon",
+          "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32548",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32548
+          ]
+        },
+        {
+          "bibkey": "supp_streamcoach_2026",
+          "name": "StreamCoach",
+          "title": "StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32281",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32281
+          ]
+        },
+        {
+          "bibkey": "supp_omnisenmo_2026",
+          "name": "OmniSenMo",
+          "title": "OmniSenMo: A Unified Multisensory Language Model for Generalizable Human Motion Estimation, Understanding, and Prediction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.30176",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://ch3ngguo.github.io/omnisenmo/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            30176
+          ]
+        },
+        {
+          "bibkey": "supp_ego_hmb_2026",
+          "name": "Ego-HMB",
+          "title": "Ego-HMB: Human Motion Bridging from Egocentric Images via A Motion Bridge Diffusion Model",
+          "year": "2026",
+          "venue": "NeurIPS 2026",
+          "paper_url": "https://arxiv.org/abs/2611.29218",
+          "websites": [
+            {
+              "kind": "github",
+              "url": "https://github.com/gaogehan/Ego-HMB"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            29218
+          ]
+        },
+        {
+          "bibkey": "supp_interband_emg_2026",
+          "name": "InterBand-EMG",
+          "title": "InterBand-EMG: A Cross-Band Foundation Model for Generalizable Hand-Pose Estimation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.27289",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            27289
+          ]
+        },
         {
           "bibkey": "supp_wear_and_go_2026",
           "name": "MOSAIC (Wear and Go)",
@@ -3441,6 +4013,41 @@
       ],
       "Human Video Animation": [
         {
+          "bibkey": "supp_easyswitch_2026",
+          "name": "EasySwitch",
+          "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.05000",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://guangyuankk.github.io/easyswitch/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            5000
+          ]
+        },
+        {
+          "bibkey": "supp_kfcavatar_2026",
+          "name": "KFCAvatar",
+          "title": "KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.03219",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            3219
+          ]
+        },
+        {
           "bibkey": "supp_remove_2026",
           "name": "ReMoVe",
           "title": "ReMoVe: Refining a Video Model's Own Motion for Coherent Human Video Generation",
@@ -4212,6 +4819,234 @@
     },
     "Interaction Modeling": {
       "Human-Object Interaction": [
+        {
+          "bibkey": "supp_egoart_2026",
+          "name": "EgoArt",
+          "title": "EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.04728",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            4728
+          ]
+        },
+        {
+          "bibkey": "supp_physgenhoi_2026",
+          "name": "PhysGenHOI",
+          "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.02329",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://binzhuxie.github.io/PhysGenHOI/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            2329
+          ]
+        },
+        {
+          "bibkey": "supp_catch_2026",
+          "name": "CATCH",
+          "title": "CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.40662",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://dinnno.github.io/catch/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            40662
+          ]
+        },
+        {
+          "bibkey": "supp_lt_hoi_2026",
+          "name": "LT-HOI",
+          "title": "Long-Term Composition of Human-Object Interactions",
+          "year": "2026",
+          "venue": "NeurIPS 2026",
+          "paper_url": "https://arxiv.org/abs/2611.40241",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://gongda0e.github.io/LTHOI/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            40241
+          ]
+        },
+        {
+          "bibkey": "supp_mira_2026",
+          "name": "MIRA",
+          "title": "MIRA: Multi-dimensional Reward Alignment for Hand-Object Interaction Video Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.39679",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            39679
+          ]
+        },
+        {
+          "bibkey": "supp_s3al_2026",
+          "name": "S3AL",
+          "title": "S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.38666",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://beingbeyond.com/research/s3al/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            38666
+          ]
+        },
+        {
+          "bibkey": "supp_dexhlm_tactile_guided_hoi_recovery_2026",
+          "name": "DexHLM (Tactile-Guided HOI Recovery)",
+          "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+          "year": "2026",
+          "venue": "NeurIPS 2026",
+          "paper_url": "https://arxiv.org/abs/2611.35954",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://dexhlm.github.io/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            35954
+          ]
+        },
+        {
+          "bibkey": "supp_myobridge_egomyo_2026",
+          "name": "MyoBridge (EgoMyo)",
+          "title": "EgoMyo: Physical Hand State Estimation from Egocentric Video and Wrist Electromyography",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34224",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://egomyo.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/SunGL001/EgoMyo"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34224
+          ]
+        },
+        {
+          "bibkey": "supp_hari4d_2026",
+          "name": "HARI4D",
+          "title": "HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32932",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://virtualhumans.mpi-inf.mpg.de/hari4d/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/xiexh20/HARI4D"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32932
+          ]
+        },
+        {
+          "bibkey": "supp_codehoi_2026",
+          "name": "CodeHOI",
+          "title": "CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.31976",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://shpark97.github.io/CodeHOI/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            31976
+          ]
+        },
+        {
+          "bibkey": "supp_tri_dno_2026",
+          "name": "Tri-DNO",
+          "title": "Tri-DNO: Trilateral Diffusion Noise Optimization for 3D Human Object Interaction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.30607",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            30607
+          ]
+        },
+        {
+          "bibkey": "supp_chord_2026",
+          "name": "CHORD",
+          "title": "CHORD: Closed-loop Human-Object Rectified-flow Decomposition",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.28682",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            28682
+          ]
+        },
         {
           "bibkey": "supp_corelate_2026",
           "name": "CoRelate",
@@ -5037,6 +5872,116 @@
           ]
         },
         {
+          "bibkey": "supp_interweave_2026",
+          "name": "InterWeave",
+          "title": "InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.05040",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://gaoyukang33.github.io/InterWeave.web/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            5040
+          ]
+        },
+        {
+          "bibkey": "supp_enact_2026",
+          "name": "ENACT",
+          "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",
+          "year": "2026",
+          "venue": "NeurIPS 2026",
+          "paper_url": "https://arxiv.org/abs/2612.02234",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://sreeharirajan.github.io/projects/ENACT/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            2234
+          ]
+        },
+        {
+          "bibkey": "supp_recovering_humans_in_context_2026",
+          "name": "Recovering Humans in Context",
+          "title": "Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.02040",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            2040
+          ]
+        },
+        {
+          "bibkey": "supp_fresh_2026",
+          "name": "FReSH",
+          "title": "FReSH: Feed-Forward Joint Reconstruction of Scene-Hand from Uncalibrated Sparse Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36957",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://lym29.github.io/FReSH/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36957
+          ]
+        },
+        {
+          "bibkey": "supp_cohere4d_2026",
+          "name": "COHERE4D",
+          "title": "COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32482",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://wangzhumei.github.io/cohere4D/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32482
+          ]
+        },
+        {
+          "bibkey": "supp_gwm_gaze_world_model_2026",
+          "name": "GWM (Gaze World Model)",
+          "title": "Gaze World Model",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.31836",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            31836
+          ]
+        },
+        {
           "bibkey": "supp_inhabitant_2026",
           "name": "Inhabitant",
           "title": "Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback",
@@ -5485,6 +6430,131 @@
         }
       ],
       "Social Interaction": [
+        {
+          "bibkey": "supp_mahjong_2026",
+          "name": "Mahjong",
+          "title": "Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.05689",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://yansen0508.github.io/Mahjong-project-page/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            5689
+          ]
+        },
+        {
+          "bibkey": "supp_rococo_2026",
+          "name": "RoCoCo",
+          "title": "RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.02450",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://kmaksatk.github.io/rococo/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            2450
+          ]
+        },
+        {
+          "bibkey": "supp_riven_2026",
+          "name": "RIVEN",
+          "title": "RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.02003",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            2003
+          ]
+        },
+        {
+          "bibkey": "supp_intermo_2026",
+          "name": "InterMo",
+          "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.38824",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://intermo-demo.pages.dev/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            38824
+          ]
+        },
+        {
+          "bibkey": "supp_intervideo_2026",
+          "name": "InterVideo",
+          "title": "Social Interaction Video Generation Needs a Social Plan",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.37376",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            37376
+          ]
+        },
+        {
+          "bibkey": "supp_interrole_2026",
+          "name": "InterRole",
+          "title": "InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36812",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://wulin97.github.io/interrole/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36812
+          ]
+        },
+        {
+          "bibkey": "supp_base_2026",
+          "name": "BASE",
+          "title": "BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.30388",
+          "websites": [],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            30388
+          ]
+        },
         {
           "bibkey": "supp_duoflow_2026",
           "name": "DuoFlow",
@@ -6216,6 +7286,26 @@
       ],
       "Actionable World Planning": [
         {
+          "bibkey": "supp_somawam_2026",
+          "name": "SomaWAM",
+          "title": "SomaWAM: Learning How the Body Meets the World",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.04358",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://wang-yinxi.github.io/SomaWAM/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            4358
+          ]
+        },
+        {
           "bibkey": "supp_egohandwam_2026",
           "name": "EgoHandWAM",
           "title": "EgoHandWAM: Probing the Role of Hand Motion in Egocentric World Action Modeling",
@@ -6537,6 +7627,124 @@
     },
     "Embodied Agency": {
       "Generalist Humanoid Control": [
+        {
+          "bibkey": "supp_dexndf_2026",
+          "name": "DexNDF",
+          "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.06306",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            6306
+          ]
+        },
+        {
+          "bibkey": "supp_motionrelay_2026",
+          "name": "MotionRelay",
+          "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.05191",
+          "websites": [],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            5191
+          ]
+        },
+        {
+          "bibkey": "supp_teamfield_2026",
+          "name": "TeamField",
+          "title": "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.01924",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://jinxxo-j.github.io/TeamField/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            1924
+          ]
+        },
+        {
+          "bibkey": "supp_embodiedhuman_2026",
+          "name": "EmbodiedHuman",
+          "title": "Who and Where Am I? Embodied Cognition-Aware Humanoid Agents",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.37012",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://embodiedhuman.github.io/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            37012
+          ]
+        },
+        {
+          "bibkey": "supp_messi_2026",
+          "name": "MESSI",
+          "title": "MESSI: Multi-Expert Soccer Skill Integration for Physics-Based Character Control",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.33011",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://neu-3dvi.github.io/MESSI/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/neu-3dvi/MESSI"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            33011
+          ]
+        },
+        {
+          "bibkey": "supp_motion_mamba_2_0_2026",
+          "name": "Motion Mamba 2.0",
+          "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.29897",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://aigeeksgroup.github.io/MotionMamba2.0/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/AIGeeksGroup/MotionMamba2.0"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            29897
+          ]
+        },
         {
           "bibkey": "supp_mixreact_2026",
           "name": "MixReact",
@@ -7468,6 +8676,122 @@
         }
       ],
       "Human-to-Agent Skill Transfer": [
+        {
+          "bibkey": "supp_roboline_2026",
+          "name": "RoboLINE",
+          "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.06297",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://research.nvidia.com/labs/amri/projects/RoboLINE/"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            6297
+          ]
+        },
+        {
+          "bibkey": "supp_emr_2026",
+          "name": "EMR",
+          "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.03948",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://rcl-robotics.github.io/emr-project/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/Beat-in-our-hearts/EMR"
+            }
+          ],
+          "sort_order": [
+            2026,
+            12,
+            0,
+            3948
+          ]
+        },
+        {
+          "bibkey": "supp_art2sim_2026",
+          "name": "Art2Sim",
+          "title": "Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.41803",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://alvinyh.github.io/Art2Sim/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/AlvinYH/Art2Sim"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            41803
+          ]
+        },
+        {
+          "bibkey": "supp_finedex_2026",
+          "name": "FineDex",
+          "title": "FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34884",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://finedex.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/zyjOrz/FineDex"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34884
+          ]
+        },
+        {
+          "bibkey": "supp_egolam_2026",
+          "name": "EgoLAM",
+          "title": "EgoLAM: Learning Latent Actions from Hand and Head Motion",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.27290",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://dzyy123.github.io/EgoLAM-Pages/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/Dzyy123/EgoLAM"
+            }
+          ],
+          "sort_order": [
+            2026,
+            11,
+            0,
+            27290
+          ]
+        },
         {
           "bibkey": "supp_awaken_hi_2026",
           "name": "Awaken-HI",
@@ -8687,6 +10011,135 @@
       ],
       "Multisensory Human Sensing": [
         {
+          "bibkey": "supp_eihp_fastmotion_eihp_visibility_data_2026",
+          "name": "EIHP-FastMotion / EIHP-Visibility",
+          "title": "EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.06320",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://wataru823.github.io/EvEgoIMU/"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            6320
+          ]
+        },
+        {
+          "bibkey": "supp_tachinpose_vet_capture_set_data_2026",
+          "name": "TachinPose-VET capture set",
+          "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.04906",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://tachintech.github.io/TachinPose-VET/"
+            },
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/datasets/Tachin-TachinTech/TachinGlove_Pro-E"
+            }
+          ],
+          "type": "Dataset",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            4906
+          ]
+        },
+        {
+          "bibkey": "supp_egomyo_data_2026",
+          "name": "EgoMyo",
+          "title": "EgoMyo: Physical Hand State Estimation from Egocentric Video and Wrist Electromyography",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34224",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://egomyo.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/SunGL001/EgoMyo"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34224
+          ]
+        },
+        {
+          "bibkey": "supp_egocarbs_data_2026",
+          "name": "EgoCARBS",
+          "title": "EgoCARBS: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.33565",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://saif-mahmud.github.io/projects/ego-carbs/"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            33565
+          ]
+        },
+        {
+          "bibkey": "supp_omnisenmo_multisensory_corpus_data_2026",
+          "name": "OmniSenMo multisensory corpus",
+          "title": "OmniSenMo: A Unified Multisensory Language Model for Generalizable Human Motion Estimation, Understanding, and Prediction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.30176",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://ch3ngguo.github.io/omnisenmo/"
+            }
+          ],
+          "type": "Dataset",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            30176
+          ]
+        },
+        {
+          "bibkey": "supp_synapmyo_data_2026",
+          "name": "SynapMyo",
+          "title": "InterBand-EMG: A Cross-Band Foundation Model for Generalizable Hand-Pose Estimation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.27289",
+          "websites": [],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            27289
+          ]
+        },
+        {
           "bibkey": "supp_motorsense_data_2026",
           "name": "MotorSense",
           "title": "MotorSense: A Video-EMG Dataset of Motoric Representations for Action Understanding",
@@ -9386,6 +10839,59 @@
     "Human Dynamics Resources": {
       "Human Video Generation and Animation": [
         {
+          "bibkey": "supp_easyswitch_bench_data_2026",
+          "name": "EasySwitch-bench",
+          "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.05000",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://guangyuankk.github.io/easyswitch/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            5000
+          ]
+        },
+        {
+          "bibkey": "supp_kfcavatar_keyframe_control_benchmark_data_2026",
+          "name": "KFCAvatar keyframe-control benchmark",
+          "title": "KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.03219",
+          "websites": [],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            3219
+          ]
+        },
+        {
+          "bibkey": "supp_humanctrl_bench_data_2026",
+          "name": "HumanCtrl-Bench",
+          "title": "HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36824",
+          "websites": [],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36824
+          ]
+        },
+        {
           "bibkey": "supp_sceneshifterbench_2026",
           "name": "SceneShifterBench",
           "title": "SceneShifter: Training-free Multi-Scene Temporal Control for Audio-driven Human Animation",
@@ -10046,6 +11552,63 @@
         }
       ],
       "Human Kinematic Motion Resources": [
+        {
+          "bibkey": "supp_manybody_data_2026",
+          "name": "ManyBody",
+          "title": "ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.00865",
+          "websites": [],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            865
+          ]
+        },
+        {
+          "bibkey": "supp_minpair_control_benchmarks_data_2026",
+          "name": "MinPair control benchmarks",
+          "title": "MinPair: Measured Minimal Pairs for Fine-Grained Control in Text-to-Motion Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32549",
+          "websites": [],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32549
+          ]
+        },
+        {
+          "bibkey": "supp_romo_hands_data_2026",
+          "name": "RoMo Hands",
+          "title": "RoMo Hands: A Large Scale Richly Organized Text to Hand Motion Dataset",
+          "year": "2026",
+          "venue": "NeurIPS 2026",
+          "paper_url": "https://arxiv.org/abs/2611.31766",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://romodataset.github.io/romo-hands/"
+            },
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/datasets/RoMoDataset/RoMo-Hands"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            31766
+          ]
+        },
         {
           "bibkey": "supp_forcebody_2026",
           "name": "ForceBody",
@@ -10895,6 +12458,22 @@
         }
       ],
       "Sport Analysis": [
+        {
+          "bibkey": "supp_ee4d_stream_data_2026",
+          "name": "EE4D-Stream",
+          "title": "StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.32281",
+          "websites": [],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            32281
+          ]
+        },
         {
           "bibkey": "supp_basketballbench_2026",
           "name": "BasketballBench",
@@ -11872,6 +13451,148 @@
       ],
       "Human-Object Interaction Data": [
         {
+          "bibkey": "supp_physgenhoi_physical_configuration_set_data_2026",
+          "name": "PhysGenHOI physical-configuration set",
+          "title": "PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.02329",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://binzhuxie.github.io/PhysGenHOI/"
+            }
+          ],
+          "type": "Dataset",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            2329
+          ]
+        },
+        {
+          "bibkey": "supp_lt_hoi_benchmark_parahome_data_2026",
+          "name": "LT-HOI benchmark (ParaHome)",
+          "title": "Long-Term Composition of Human-Object Interactions",
+          "year": "2026",
+          "venue": "NeurIPS 2026",
+          "paper_url": "https://arxiv.org/abs/2611.40241",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://gongda0e.github.io/LTHOI/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            40241
+          ]
+        },
+        {
+          "bibkey": "supp_s3al_3d_hoi_annotations_data_2026",
+          "name": "S3AL 3D HOI annotations",
+          "title": "S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.38666",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://beingbeyond.com/research/s3al/"
+            }
+          ],
+          "type": "Dataset",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            38666
+          ]
+        },
+        {
+          "bibkey": "supp_handquery_syn_handquery_real_handquery_eval_data_2026",
+          "name": "HandQuery-Syn / HandQuery-Real / HandQuery-Eval",
+          "title": "HandQuery: Dense Vertex Queries for Multi-View 4D Hand Reconstruction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36369",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://reconworldlab.github.io/handquery/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/ReconWorldLab/handquery"
+            },
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/ReconWorldLab/HandQuery"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36369
+          ]
+        },
+        {
+          "bibkey": "supp_codehoi_bench_data_2026",
+          "name": "CodeHOI-Bench",
+          "title": "CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.31976",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://shpark97.github.io/CodeHOI/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            31976
+          ]
+        },
+        {
+          "bibkey": "supp_egosurghands_data_2026",
+          "name": "EgoSurgHands",
+          "title": "EgoSurgHands: An Egocentric 3D Hand Pose Dataset & Benchmark for Open Surgery Training",
+          "year": "2026",
+          "venue": "NeurIPS 2026 (Evaluations & Datasets)",
+          "paper_url": "https://arxiv.org/abs/2611.27101",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://egosurghands.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/monk1337/egoSurgHands"
+            },
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/datasets/surgicalinformatics/EgoSurgHands"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            27101
+          ]
+        },
+        {
           "bibkey": "supp_handworldbench_2026",
           "name": "HandWorldBench / HandWorldBench-Corpus",
           "title": "HandWorldBench: A Unified Benchmark for Hand-Centric World Models",
@@ -12488,6 +14209,72 @@
           ]
         },
         {
+          "bibkey": "supp_interweave_data_hosi_evaluation_set_data_2026",
+          "name": "InterWeave data / HOSI evaluation set",
+          "title": "InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.05040",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://gaoyukang33.github.io/InterWeave.web/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/gaoyukang33/InterWeave"
+            },
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/datasets/gaoyukang33/InterWeave"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            5040
+          ]
+        },
+        {
+          "bibkey": "supp_hispace_data_2026",
+          "name": "HiSpace",
+          "title": "Humans in Space: Benchmarking Dynamic Human-Grounded Spatial Reasoning",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.00948",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://hispace-bench.github.io/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            948
+          ]
+        },
+        {
+          "bibkey": "supp_gaze_world_model_gaze_shift_annotations_data_2026",
+          "name": "Gaze World Model gaze-shift annotations",
+          "title": "Gaze World Model",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.31836",
+          "websites": [],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            31836
+          ]
+        },
+        {
           "bibkey": "supp_inhabit_bench_2026",
           "name": "Inhabit",
           "title": "Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback",
@@ -12631,6 +14418,89 @@
         }
       ],
       "Social Interaction Data": [
+        {
+          "bibkey": "supp_egorereal_data_2026",
+          "name": "EgoReReal",
+          "title": "RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.02003",
+          "websites": [],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            2003
+          ]
+        },
+        {
+          "bibkey": "supp_intermo_speech_motion_benchmark_data_2026",
+          "name": "InterMo speech–motion benchmark",
+          "title": "InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.38824",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://intermo-demo.pages.dev/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            38824
+          ]
+        },
+        {
+          "bibkey": "supp_spatialtom_data_2026",
+          "name": "SpatialToM",
+          "title": "SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.36849",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://spatialtom-bench.github.io/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            36849
+          ]
+        },
+        {
+          "bibkey": "supp_airis_data_2026",
+          "name": "AIRIS",
+          "title": "AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.34347",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://airis-bench.github.io/"
+            },
+            {
+              "kind": "github",
+              "url": "https://github.com/AIRIS-bench/AIRIS"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            34347
+          ]
+        },
         {
           "bibkey": "supp_motionspeech_2026",
           "name": "MotionSpeech",
@@ -13186,6 +15056,48 @@
     "Human Embodiment Resources": {
       "Human Data for Embodied AI": [
         {
+          "bibkey": "supp_zego_zego_clean_data_2026",
+          "name": "ZEGO / ZEGO-Clean",
+          "title": "ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.37282",
+          "websites": [
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/datasets/zatt-ai/ZEGO"
+            }
+          ],
+          "type": "Dataset",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            37282
+          ]
+        },
+        {
+          "bibkey": "supp_dexhlm_data_2026",
+          "name": "DexHLM",
+          "title": "DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction",
+          "year": "2026",
+          "venue": "NeurIPS 2026",
+          "paper_url": "https://arxiv.org/abs/2611.35954",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://dexhlm.github.io/"
+            }
+          ],
+          "type": "Dataset + Benchmark",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            35954
+          ]
+        },
+        {
           "bibkey": "supp_awaken_human_2026",
           "name": "Awaken-Human",
           "title": "Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience",
@@ -13657,6 +15569,94 @@
         }
       ],
       "Physical Humanoid Control": [
+        {
+          "bibkey": "supp_roboline_interaction_aware_navigation_benchmarks_data_2026",
+          "name": "RoboLINE interaction-aware navigation benchmarks",
+          "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.06297",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://research.nvidia.com/labs/amri/projects/RoboLINE/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            6297
+          ]
+        },
+        {
+          "bibkey": "supp_carrybench_data_2026",
+          "name": "CarryBench",
+          "title": "TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2612.01924",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://jinxxo-j.github.io/TeamField/"
+            }
+          ],
+          "type": "Benchmark",
+          "sort_order": [
+            2026,
+            12,
+            0,
+            1924
+          ]
+        },
+        {
+          "bibkey": "supp_robohome_scenes_loco_manipulation_trajectories_data_2026",
+          "name": "RoboHome scenes / loco-manipulation trajectories",
+          "title": "RoboHome: Whole-Home Simulation Scene and Data Generation for Embodied Long-Horizon Loco-Manipulation",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.37700",
+          "websites": [
+            {
+              "kind": "github",
+              "url": "https://github.com/Roboparty/RoboHome"
+            }
+          ],
+          "type": "Dataset",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            37700
+          ]
+        },
+        {
+          "bibkey": "supp_motion_mamba_2_0_g1_motion_corpus_data_2026",
+          "name": "Motion Mamba 2.0 G1 motion corpus",
+          "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+          "year": "2026",
+          "venue": "arXiv 2026",
+          "paper_url": "https://arxiv.org/abs/2611.29897",
+          "websites": [
+            {
+              "kind": "homepage",
+              "url": "https://aigeeksgroup.github.io/MotionMamba2.0/"
+            },
+            {
+              "kind": "huggingface",
+              "url": "https://huggingface.co/datasets/AIGeeksGroup/MotionMamba2.0"
+            }
+          ],
+          "type": "Dataset",
+          "sort_order": [
+            2026,
+            11,
+            0,
+            29897
+          ]
+        },
         {
           "bibkey": "supp_social_humanoid_hhi_2026",
           "name": "Human-Humanoid Interaction (HHI)",

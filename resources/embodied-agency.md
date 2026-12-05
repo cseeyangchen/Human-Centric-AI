@@ -28,6 +28,12 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| DexNDF | DexNDF: Object-Aware Geometric Dexterous Hand Priors | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.06306 "Paper page") | - |
+| MotionRelay | MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05191 "Paper page") | - |
+| TeamField | TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.01924 "Paper page") | [:house:](https://jinxxo-j.github.io/TeamField/ "Homepage") |
+| EmbodiedHuman | Who and Where Am I? Embodied Cognition-Aware Humanoid Agents | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.37012 "Paper page") | [:house:](https://embodiedhuman.github.io/ "Homepage") |
+| MESSI | MESSI: Multi-Expert Soccer Skill Integration for Physics-Based Character Control | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.33011 "Paper page") | [:house:](https://neu-3dvi.github.io/MESSI/ "Homepage") [:octocat:](https://github.com/neu-3dvi/MESSI "GitHub") |
+| Motion Mamba 2.0 | Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.29897 "Paper page") | [:house:](https://aigeeksgroup.github.io/MotionMamba2.0/ "Homepage") [:octocat:](https://github.com/AIGeeksGroup/MotionMamba2.0 "GitHub") |
 | MixReact | MixReact: Physics-Based Reactive Humanoid Control from Multimodal Cues via a Discrete-Continuous Mixture of Transformers | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.26218 "Paper page") | [:house:](https://binlee26.github.io/MixReact_Page/ "Homepage") |
 | Kimodo-Policy | Kimodo-Policy: Learning Kinematic Action Models for Humanoid Loco-Manipulation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.11554 "Paper page") | [:house:](https://kimodo-policy.github.io/ "Homepage") [:octocat:](https://github.com/kimodo-policy/kimodo-policy "GitHub") |
 | Social Humanoid | Social Humanoid: Socially Responsive Human-Humanoid Interaction | CoRL 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.08407 "Paper page") | [:house:](https://von31.github.io/social-humanoid/ "Homepage") |
@@ -86,6 +92,11 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| RoboLINE | RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.06297 "Paper page") | [:house:](https://research.nvidia.com/labs/amri/projects/RoboLINE/ "Homepage") |
+| EMR | EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.03948 "Paper page") | [:house:](https://rcl-robotics.github.io/emr-project/ "Homepage") [:octocat:](https://github.com/Beat-in-our-hearts/EMR "GitHub") |
+| Art2Sim | Art2Sim: Learning Physically Executable Full-Body Humanoid Interaction with Articulated Objects from Video Priors | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.41803 "Paper page") | [:house:](https://alvinyh.github.io/Art2Sim/ "Homepage") [:octocat:](https://github.com/AlvinYH/Art2Sim "GitHub") |
+| FineDex | FineDex: Bridging Fine-Grained Human-Object Interaction Generation to Dexterous Humanoid Manipulation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.34884 "Paper page") | [:house:](https://finedex.github.io/ "Homepage") [:octocat:](https://github.com/zyjOrz/FineDex "GitHub") |
+| EgoLAM | EgoLAM: Learning Latent Actions from Hand and Head Motion | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.27290 "Paper page") | [:house:](https://dzyy123.github.io/EgoLAM-Pages/ "Homepage") [:octocat:](https://github.com/Dzyy123/EgoLAM "GitHub") |
 | Awaken-HI | Awaken-HI: Scaling Humanoid Intelligence with Whole-Body Human Experience | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.26420 "Paper page") | [:house:](https://engineai-robotics.github.io/Awaken-HI/ "Homepage") [:octocat:](https://github.com/engineai-robotics/Awaken-HI "GitHub") |
 | Ego2X | Ego2X: Contact-aware Transfer from Egocentric Human Data to Any Robot | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.24138 "Paper page") | - |
 | HumanWAM (Open-HumanWAM) | Open-HumanWAM: An Open Recipe for Scaling Human and Robot Experience for Embodied Foundation Models | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.06817 "Paper page") | [:house:](https://dagroup-pku.github.io/open-humanwam/ "Homepage") [:octocat:](https://github.com/DAGroup-PKU/HumanNet/tree/open-humanscale "GitHub") |

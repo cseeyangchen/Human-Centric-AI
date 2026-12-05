@@ -56,6 +56,7 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| SomaWAM | SomaWAM: Learning How the Body Meets the World | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.04358 "Paper page") | [:house:](https://wang-yinxi.github.io/SomaWAM/ "Homepage") |
 | EgoHandWAM | EgoHandWAM: Probing the Role of Hand Motion in Egocentric World Action Modeling | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.22151 "Paper page") | - |
 | EgoGeneralist | EgoGeneralist: Unifying Egocentric Action-Video Tasks through Video-Native Modeling | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.08477 "Paper page") | [:house:](https://www.neiljin.site/egogeneralist_page/ "Homepage") |
 | Ropedia W0 | Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2610.26855 "Paper page") | [:house:](https://ropedia.github.io/ropedia-w0/ "Homepage") [:octocat:](https://github.com/Ropedia/ropedia-w0 "GitHub") |

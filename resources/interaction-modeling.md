@@ -31,6 +31,18 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| EgoArt | EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.04728 "Paper page") | - |
+| PhysGenHOI | PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02329 "Paper page") | [:house:](https://binzhuxie.github.io/PhysGenHOI/ "Homepage") |
+| CATCH | CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.40662 "Paper page") | [:house:](https://dinnno.github.io/catch/ "Homepage") |
+| LT-HOI | Long-Term Composition of Human-Object Interactions | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.40241 "Paper page") | [:house:](https://gongda0e.github.io/LTHOI/ "Homepage") |
+| MIRA | MIRA: Multi-dimensional Reward Alignment for Hand-Object Interaction Video Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.39679 "Paper page") | - |
+| S3AL | S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.38666 "Paper page") | [:house:](https://beingbeyond.com/research/s3al/ "Homepage") |
+| DexHLM (Tactile-Guided HOI Recovery) | DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.35954 "Paper page") | [:house:](https://dexhlm.github.io/ "Homepage") |
+| MyoBridge (EgoMyo) | EgoMyo: Physical Hand State Estimation from Egocentric Video and Wrist Electromyography | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.34224 "Paper page") | [:house:](https://egomyo.github.io/ "Homepage") [:octocat:](https://github.com/SunGL001/EgoMyo "GitHub") |
+| HARI4D | HARI4D: Hand-Articulation Aware 4D Reconstruction of Human-Object Interaction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.32932 "Paper page") | [:house:](https://virtualhumans.mpi-inf.mpg.de/hari4d/ "Homepage") [:octocat:](https://github.com/xiexh20/HARI4D "GitHub") |
+| CodeHOI | CodeHOI: Code with Agents for Physically Plausible 4D Hand-Object Interaction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.31976 "Paper page") | [:house:](https://shpark97.github.io/CodeHOI/ "Homepage") |
+| Tri-DNO | Tri-DNO: Trilateral Diffusion Noise Optimization for 3D Human Object Interaction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.30607 "Paper page") | - |
+| CHORD | CHORD: Closed-loop Human-Object Rectified-flow Decomposition | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.28682 "Paper page") | - |
 | CoRelate | CoRelate: Coordinated Human-Object Motion Synthesis through Interaction Relations | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.25166 "Paper page") | - |
 | HOForce | HOForce: Motion and Force Reconstruction of Hand-Object Interaction Using a Single-View RGB-D Video | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.23871 "Paper page") | [🤗](https://huggingface.co/spaces/fnoi16wjhui/HOForce "Hugging Face") |
 | TouchTwin | TouchTwin: Scaling Human Touch Data via Real-to-Sim-to-Real | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.17619 "Paper page") | [:house:](https://touchtwin.github.io/ "Homepage") |
@@ -86,6 +98,12 @@
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
 | InteractAgent | InteractAgent: Agentic Human Motion Interaction with Memory-Augmented Reflection | WACV 2027 | [:page_facing_up:](https://arxiv.org/abs/2610.25649 "Paper page") | [:octocat:](https://github.com/AIGeeksGroup/InteractAgent "GitHub") |
+| InterWeave | InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05040 "Paper page") | [:house:](https://gaoyukang33.github.io/InterWeave.web/ "Homepage") |
+| ENACT | ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02234 "Paper page") | [:house:](https://sreeharirajan.github.io/projects/ENACT/ "Homepage") |
+| Recovering Humans in Context | Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02040 "Paper page") | - |
+| FReSH | FReSH: Feed-Forward Joint Reconstruction of Scene-Hand from Uncalibrated Sparse Videos | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.36957 "Paper page") | [:house:](https://lym29.github.io/FReSH/ "Homepage") |
+| COHERE4D | COHERE4D: Training-Free Dense Surface Alignment for Coherent Metric 4D Human-Scene Reconstruction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.32482 "Paper page") | [:house:](https://wangzhumei.github.io/cohere4D/ "Homepage") |
+| GWM (Gaze World Model) | Gaze World Model | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.31836 "Paper page") | - |
 | Inhabitant | Inhabitant: An Agent Framework for Long-Horizon Human-Scene Interaction with Spatial Control and Quantitative Feedback | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.25005 "Paper page") | [:house:](https://ryenhails.github.io/Inhabitant/ "Homepage") |
 | EgoHMP | EgoHMP: Achieving Precise Human Motion Prediction in 3D Scenes via Egocentric Cues | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.13654 "Paper page") | - |
 | EgoMo3R | EgoMo3R: Joint Egocentric Motion and Scene Reconstruction | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.01627 "Paper page") | [:house:](https://chaitanya100100.github.io/EgoMo3R/ "Homepage") [:octocat:](https://github.com/chaitanya100100/EgoMo3R "GitHub") |
@@ -121,6 +139,13 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| Mahjong | Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05689 "Paper page") | [:house:](https://yansen0508.github.io/Mahjong-project-page/ "Homepage") |
+| RoCoCo | RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02450 "Paper page") | [:house:](https://kmaksatk.github.io/rococo/ "Homepage") |
+| RIVEN | RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02003 "Paper page") | - |
+| InterMo | InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.38824 "Paper page") | [:house:](https://intermo-demo.pages.dev/ "Homepage") |
+| InterVideo | Social Interaction Video Generation Needs a Social Plan | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.37376 "Paper page") | - |
+| InterRole | InterRole: Late-Binding Interaction Evidence for Participant-Grounded Two-Person Motion Understanding | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.36812 "Paper page") | [:house:](https://wulin97.github.io/interrole/ "Homepage") |
+| BASE | BASE: A Backend-Agnostic Streaming Embodiment Layer for Full-Duplex Conversational Avatars | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.30388 "Paper page") | - |
 | DuoFlow | DuoFlow: Towards Synchronized Speech and Motion Generation with Fine-Grained Control | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.21530 "Paper page") | [:house:](https://jundong-dev.github.io/DuoFlow-project-page/ "Homepage") [:octocat:](https://github.com/JunDong-dev/DuoFlow "GitHub") |
 | TalkFlow | TalkFlow: Structured Latent Flow Matching for Speech Driven Holistic Motion Generation | SIGGRAPH Asia 2026 | [:page_facing_up:](https://arxiv.org/abs/2610.40972 "Paper page") | [:house:](https://xinmuwang.github.io/TalkFlow/ "Homepage") |
 | GLARE | GLARE: Generating Listening Heads with Appropriate Reactions | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2609.40317 "Paper page") | [:octocat:](https://github.com/lzk901372/glare "GitHub") |

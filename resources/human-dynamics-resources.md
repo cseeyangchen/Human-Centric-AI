@@ -42,6 +42,9 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| EasySwitch-bench | Benchmark | arXiv 2026 | EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars | [:page_facing_up:](https://arxiv.org/abs/2612.05000 "Paper page") | [:house:](https://guangyuankk.github.io/easyswitch/ "Homepage") |
+| KFCAvatar keyframe-control benchmark | Benchmark | arXiv 2026 | KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation | [:page_facing_up:](https://arxiv.org/abs/2612.03219 "Paper page") | - |
+| HumanCtrl-Bench | Benchmark | arXiv 2026 | HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing | [:page_facing_up:](https://arxiv.org/abs/2611.36824 "Paper page") | - |
 | SceneShifterBench | Benchmark | NeurIPS 2026 | SceneShifter: Training-free Multi-Scene Temporal Control for Audio-driven Human Animation | [:page_facing_up:](https://arxiv.org/abs/2611.09960 "Paper page") | [:house:](https://jameslong199.github.io/SceneShifter/ "Homepage") [:octocat:](https://github.com/JamesLong199/SceneShifter "GitHub") |
 | ReXMo paired-triplet data | Dataset | arXiv 2026 | ReXMo: End-to-End Video Character Replacement with Expression and Motion Preservation | [:page_facing_up:](https://arxiv.org/abs/2611.04633 "Paper page") | - |
 | JointLight multi-illumination data | Dataset + Benchmark | SIGGRAPH Asia 2026 | JointLight: Human-Centric Video Relighting with Asynchronous RGB-Irradiance Joint Modeling | [:page_facing_up:](https://arxiv.org/abs/2610.29780 "Paper page") | [:house:](https://sagileo.github.io/JointLight/ "Homepage") [:octocat:](https://github.com/IGLICT/JointLight "GitHub") |
@@ -97,6 +100,9 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| ManyBody | Dataset + Benchmark | arXiv 2026 | ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation | [:page_facing_up:](https://arxiv.org/abs/2612.00865 "Paper page") | - |
+| MinPair control benchmarks | Benchmark | arXiv 2026 | MinPair: Measured Minimal Pairs for Fine-Grained Control in Text-to-Motion Generation | [:page_facing_up:](https://arxiv.org/abs/2611.32549 "Paper page") | - |
+| RoMo Hands | Dataset + Benchmark | NeurIPS 2026 | RoMo Hands: A Large Scale Richly Organized Text to Hand Motion Dataset | [:page_facing_up:](https://arxiv.org/abs/2611.31766 "Paper page") | [:house:](https://romodataset.github.io/romo-hands/ "Homepage") [🤗](https://huggingface.co/datasets/RoMoDataset/RoMo-Hands "Hugging Face") |
 | ForceBody | Dataset + Benchmark | NeurIPS 2026 (Evaluations &amp; Datasets) | ForceBody: Force-Paired Parametric Body Motion with Torque Uncertainty | [:page_facing_up:](https://arxiv.org/abs/2611.22769 "Paper page") | [:octocat:](https://github.com/DominoAI-Lab/ForceBody-NeurIPS-ED-2026 "GitHub") [🤗](https://huggingface.co/datasets/kwonjoon/ForceBody "Hugging Face") |
 | DySAM / DySAL | Dataset + Benchmark | arXiv 2026 | MOMO: Human Motion from Moving Sounds | [:page_facing_up:](https://arxiv.org/abs/2610.24522 "Paper page") | [:house:](https://cdlchoi.github.io/projects/MOMO/ "Homepage") |
 | K-Pop Stress Test | Benchmark | arXiv 2026 | A Diagnostic Study of World-Space Human Recovery Under High Camera Dynamics | [:page_facing_up:](https://arxiv.org/abs/2610.19729 "Paper page") | [:house:](https://chien90190.github.io/worldhmr-fastcam-website/ "Homepage") [:octocat:](https://github.com/chien90190/worldhmr-fastcam "GitHub") [🤗](https://huggingface.co/datasets/chien90190/worldhmr-fastcam "Hugging Face") |
@@ -162,6 +168,7 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| EE4D-Stream | Dataset + Benchmark | arXiv 2026 | StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning | [:page_facing_up:](https://arxiv.org/abs/2611.32281 "Paper page") | - |
 | BasketballBench | Benchmark | arXiv 2026 | Towards Comprehensive Basketball Understanding | [:page_facing_up:](https://arxiv.org/abs/2608.23435 "Paper page") | - |
 | SoccerLens | Benchmark | arXiv 2026 | SoccerLens: Grounded Soccer Video Understanding Beyond Accuracy | [:page_facing_up:](https://arxiv.org/abs/2605.09598 "Paper page") | [:octocat:](https://github.com/IsmaelElsharkawi/SoccerLensDataset "GitHub") [:octocat:](https://github.com/IsmaelElsharkawi/SoccerExplainability "GitHub") |
 | FSBench | Benchmark | CVPR 2025 | FSBench: A Figure Skating Benchmark for Advancing Artistic Sports Understanding | [:page_facing_up:](https://doi.org/10.1109/cvpr52734.2025.01269 "Paper page") | [:octocat:](https://github.com/Moomin-Fin/Ano "GitHub") |

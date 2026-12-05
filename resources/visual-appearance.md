@@ -57,6 +57,7 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| PHALP++ | Remembering Faces for Long-Range Human Tracking | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.04681 "Paper page") | - |
 | SapiensID 2.0 | SapiensID 2.0: Aligning Human Recognition Foundation Models with Human Perception | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2608.10497 "Paper page") | - |
 | ChatReID | ChatReID: Open-ended Interactive Person Retrieval via Hierarchical Progressive Tuning for Vision Language Models | ICCV 2025 | [:page_facing_up:](https://openaccess.thecvf.com/content/ICCV2025/papers/Niu_ChatReID_Open-ended_Interactive_Person_Retrieval_via_Hierarchical_Progressive_Tuning_for_ICCV_2025_paper.pdf "Paper page") | - |
 | GIF | GIF: Generative Inspiration for Face Recognition at Scale | CVPR 2025 | [:page_facing_up:](https://openaccess.thecvf.com/content/CVPR2025/html/Ebrahimi_GIF_Generative_Inspiration_for_Face_Recognition_at_Scale_CVPR_2025_paper.html "Paper page") | - |

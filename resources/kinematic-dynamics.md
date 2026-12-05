@@ -28,6 +28,20 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| EvEgoIMU | EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.06320 "Paper page") | [:house:](https://wataru823.github.io/EvEgoIMU/ "Homepage") |
+| PoseForce (ManyBody) | ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.00865 "Paper page") | - |
+| HiT | HiT: Human Inertial Transformer | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.36562 "Paper page") | - |
+| ContextHands | ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.34027 "Paper page") | - |
+| MoSk | MoSk: A Unified Motion-Skeleton Foundation Model for Human Motion Understanding and Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.34022 "Paper page") | [:house:](https://kaist-viclab.github.io/MoSk_site/ "Homepage") [:octocat:](https://github.com/KAIST-VICLab/MoSk "GitHub") |
+| MotionODE | MotionODE: Enhancing Autoregressive Text-to-Motion Generation with Continuous-Depth Modeling | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.33826 "Paper page") | - |
+| MMotion | MMotion: Collaborative Cross-Scale Memory for Text-to-Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.33819 "Paper page") | - |
+| CoSMo | CoSMo: A Compact Spectral Space of Body Motion in Video | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.33296 "Paper page") | [:house:](https://cosmospectral.github.io/cosmo/ "Homepage") |
+| MinPair | MinPair: Measured Minimal Pairs for Fine-Grained Control in Text-to-Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.32549 "Paper page") | - |
+| SetCon | SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.32548 "Paper page") | - |
+| StreamCoach | StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.32281 "Paper page") | - |
+| OmniSenMo | OmniSenMo: A Unified Multisensory Language Model for Generalizable Human Motion Estimation, Understanding, and Prediction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.30176 "Paper page") | [:house:](https://ch3ngguo.github.io/omnisenmo/ "Homepage") |
+| Ego-HMB | Ego-HMB: Human Motion Bridging from Egocentric Images via A Motion Bridge Diffusion Model | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.29218 "Paper page") | [:octocat:](https://github.com/gaogehan/Ego-HMB "GitHub") |
+| InterBand-EMG | InterBand-EMG: A Cross-Band Foundation Model for Generalizable Hand-Pose Estimation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.27289 "Paper page") | - |
 | MOSAIC (Wear and Go) | Wear and Go: Calibration Free Sparse Inertial Motion Capture via Online Sensor Setup Estimation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.22894 "Paper page") | [:house:](https://tanyuanshuo.github.io/wearandgo_page/ "Homepage") |
 | BAL | BAL: Bidirectional Autoregression in Latent Space for Learning Human Movement Representations | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.18559 "Paper page") | [:octocat:](https://github.com/kyotovision-public/bal "GitHub") |
 | FlashMotion | FlashMotion: Ultra-Fast Long-Term 3D Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.13626 "Paper page") | [:house:](https://sun-happy-ykx.github.io/FlashMotion-Project/ "Homepage") [:octocat:](https://github.com/Sun-Happy-YKX/FlashMotion-release "GitHub") |
@@ -116,6 +130,8 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| EasySwitch | EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05000 "Paper page") | [:house:](https://guangyuankk.github.io/easyswitch/ "Homepage") |
+| KFCAvatar | KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.03219 "Paper page") | - |
 | ReMoVe | ReMoVe: Refining a Video Model's Own Motion for Coherent Human Video Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.18666 "Paper page") | - |
 | SceneShifter | SceneShifter: Training-free Multi-Scene Temporal Control for Audio-driven Human Animation | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.09960 "Paper page") | [:house:](https://jameslong199.github.io/SceneShifter/ "Homepage") [:octocat:](https://github.com/JamesLong199/SceneShifter "GitHub") |
 | FUHA | Compact Motion Embeddings for Feed-forward Unified Human Animation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.07481 "Paper page") | - |
