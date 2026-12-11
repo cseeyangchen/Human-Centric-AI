@@ -31,6 +31,9 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| RRL-HOI | RRL-HOI: Reflective Reinforcement Learning for Open-Vocabulary HOI Detection | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.16593 "Paper page") | [:octocat:](https://github.com/xuyongchao-bot/RRL-HOI "GitHub") |
+| FORM-HOI (markerless reconstruction pipeline) | FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.15683 "Paper page") | [:house:](https://nvidia-isaac.github.io/FORM-HOI/ "Homepage") |
+| HOI-GPT | HOI-GPT: Agentic 4D Hand-Object Reconstruction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.11062 "Paper page") | - |
 | EgoArt | EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.04728 "Paper page") | - |
 | PhysGenHOI | PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02329 "Paper page") | [:house:](https://binzhuxie.github.io/PhysGenHOI/ "Homepage") |
 | CATCH | CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.40662 "Paper page") | [:house:](https://dinnno.github.io/catch/ "Homepage") |
@@ -98,6 +101,12 @@
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
 | InteractAgent | InteractAgent: Agentic Human Motion Interaction with Memory-Augmented Reflection | WACV 2027 | [:page_facing_up:](https://arxiv.org/abs/2610.25649 "Paper page") | [:octocat:](https://github.com/AIGeeksGroup/InteractAgent "GitHub") |
+| PRIMA | PRIMA: Plausible Human-Object-Scene Reconstruction with Interaction-Guided Multi-modal Agents | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.17240 "Paper page") | [:house:](https://yuxuan-xue.com/prima/ "Homepage") |
+| Dwell3R | Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.17158 "Paper page") | [:house:](https://pradyumnaym.github.io/dwell3r/ "Homepage") |
+| CoAct | CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.17010 "Paper page") | [:house:](https://xzhang-t.github.io/CoAct/ "Homepage") |
+| CIRCA | CIRCA: Learning Scene-Grounded Motion Agents for Long-Horizon Human-Object-Scene Interaction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.14932 "Paper page") | - |
+| EgoWAVE | EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.10018 "Paper page") | - |
+| RoomActor | RoomActor: Metric Human Motion from a Single Photograph and a Sentence | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.08348 "Paper page") | [:house:](https://jingong-chen.github.io/RoomActor/ "Homepage") |
 | InterWeave | InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05040 "Paper page") | [:house:](https://gaoyukang33.github.io/InterWeave.web/ "Homepage") |
 | ENACT | ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration | NeurIPS 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02234 "Paper page") | [:house:](https://sreeharirajan.github.io/projects/ENACT/ "Homepage") |
 | Recovering Humans in Context | Recovering Humans in Context: Joint 4D Scene and Human Body Reconstruction from Monocular Video | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02040 "Paper page") | - |
@@ -139,6 +148,8 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| UpBeat | UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.12298 "Paper page") | [:house:](https://mubtasimahasan.github.io/UpBeat/ "Homepage") [:octocat:](https://github.com/mubtasimahasan/UpBeat "GitHub") [🤗](https://huggingface.co/mubtasim/UpBeat "Hugging Face") |
+| LISMO | Listen, Speak, and Move: Controllable Whole-Body Conversational Interaction from Avatars to Humanoids | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.12202 "Paper page") | [:house:](https://listen-speak-move.github.io/ "Homepage") |
 | Mahjong | Long-Form Joint Speech and Gesture Synthesis from Text with Diffusion Forcing | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05689 "Paper page") | [:house:](https://yansen0508.github.io/Mahjong-project-page/ "Homepage") |
 | RoCoCo | RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02450 "Paper page") | [:house:](https://kmaksatk.github.io/rococo/ "Homepage") |
 | RIVEN | RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.02003 "Paper page") | - |

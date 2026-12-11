@@ -1409,5 +1409,204 @@
       "https://research.nvidia.com/labs/amri/projects/RoboLINE/"
     ],
     "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_mt_hoi_data_2026",
+    "category": "Human-Object Interaction Data",
+    "name": "MT-HOI",
+    "title": "MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.07365",
+    "websites": [
+      "https://gdwang08.github.io/mt-hoi/"
+    ],
+    "type": "Dataset + Benchmark"
+  },
+  {
+    "bibkey": "supp_gazewam_intent_following_evaluation_nymeriaplus_data_2026",
+    "category": "Human-Object Interaction Data",
+    "name": "GazeWAM intent-following evaluation (NymeriaPlus)",
+    "title": "GazeWAM: Intent-Aware Egocentric World Action Models",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.06653",
+    "websites": [
+      "https://gazewam.github.io/",
+      "https://github.com/facebookresearch/GazeWAM"
+    ],
+    "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_maxfullbody_data_2026",
+    "category": "Multisensory Human Sensing",
+    "name": "MaxFullBody",
+    "title": "EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.09386",
+    "websites": [
+      "https://dongludeeplearning.github.io/EgoMax3D.html"
+    ],
+    "type": "Dataset"
+  },
+  {
+    "bibkey": "supp_motiondelta_differencing_benchmark_motionfix_data_2026",
+    "category": "Human Kinematic Motion Resources",
+    "name": "MotionDelta differencing benchmark (MotionFix)",
+    "title": "3D Human Motion Differencing",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.10465",
+    "websites": [
+      "https://xusy2333.com/MotionDelta/"
+    ],
+    "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_hsi_hard_data_2026",
+    "category": "Human-Scene Interaction Data",
+    "name": "HSI-Hard",
+    "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.17158",
+    "websites": [
+      "https://pradyumnaym.github.io/dwell3r/"
+    ],
+    "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_sportsmm_data_2026",
+    "category": "Sport Analysis",
+    "name": "SportsMM",
+    "title": "SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.16825",
+    "websites": [
+      "https://shijiezhang-research.github.io/SportsMM-website/",
+      "https://huggingface.co/datasets/seavislab/SportsMM"
+    ],
+    "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_handsinmotion_data_2026",
+    "category": "Human Kinematic Motion Resources",
+    "name": "HandsInMotion",
+    "title": "HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.16585",
+    "websites": [
+      "https://o-ikne.github.io/HandsInMotion/",
+      "https://github.com/o-ikne/HandsInMotion"
+    ],
+    "type": "Dataset"
+  },
+  {
+    "bibkey": "supp_emopref_12k_emopref_bench_data_2026",
+    "category": "Human Video Generation and Animation",
+    "name": "EmoPref-12K / EmoPref-Bench",
+    "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.16259",
+    "websites": [
+      "https://github.com/fudan-generative-vision/EmoPref"
+    ],
+    "type": "Dataset + Benchmark"
+  },
+  {
+    "bibkey": "supp_form_hoi_data_2026",
+    "category": "Human-Object Interaction Data",
+    "name": "FORM-HOI",
+    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.15683",
+    "websites": [
+      "https://nvidia-isaac.github.io/FORM-HOI/",
+      "https://huggingface.co/datasets/nvidia/form-hoi"
+    ],
+    "type": "Dataset"
+  },
+  {
+    "bibkey": "supp_editanimate_instruction_editing_benchmark_data_2026",
+    "category": "Human Video Generation and Animation",
+    "name": "EditAnimate instruction-editing benchmark",
+    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.15464",
+    "websites": [
+      "https://editanimate.github.io/"
+    ],
+    "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_circa_test_120_transfer_237_data_2026",
+    "category": "Human-Scene Interaction Data",
+    "name": "CIRCA Test-120 / Transfer-237",
+    "title": "CIRCA: Learning Scene-Grounded Motion Agents for Long-Horizon Human-Object-Scene Interaction",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.14932",
+    "websites": [],
+    "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_wearact_bench_data_2026",
+    "category": "Virtual Try-On",
+    "name": "WearAct-Bench",
+    "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.13700",
+    "websites": [
+      "https://taobaotmall-algorithmproducts.github.io/wearact/",
+      "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+      "https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench",
+      "https://modelscope.cn/datasets/TaoTianGroup/WearAct-Bench"
+    ],
+    "type": "Benchmark"
+  },
+  {
+    "bibkey": "supp_motionmontage_data_2026",
+    "category": "Human Kinematic Motion Resources",
+    "name": "MotionMontage",
+    "title": "MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.13372",
+    "websites": [
+      "https://yuchy-zhao.github.io/MotionMontage/"
+    ],
+    "type": "Dataset"
+  },
+  {
+    "bibkey": "supp_journey_journey_slambench_data_2026",
+    "category": "Human-Scene Interaction Data",
+    "name": "Journey / Journey-SlamBench",
+    "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.12714",
+    "websites": [],
+    "type": "Dataset + Benchmark"
+  },
+  {
+    "bibkey": "supp_e3d_online_data_2026",
+    "category": "Social Interaction Data",
+    "name": "E3D-Online",
+    "title": "UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation",
+    "year": "2026",
+    "venue": "arXiv 2026",
+    "paper_url": "https://arxiv.org/abs/2612.12298",
+    "websites": [
+      "https://mubtasimahasan.github.io/UpBeat/",
+      "https://github.com/mubtasimahasan/UpBeat"
+    ],
+    "type": "Benchmark"
   }
 ]

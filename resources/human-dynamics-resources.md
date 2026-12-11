@@ -42,6 +42,8 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| EmoPref-12K / EmoPref-Bench | Dataset + Benchmark | arXiv 2026 | Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences | [:page_facing_up:](https://arxiv.org/abs/2612.16259 "Paper page") | [:octocat:](https://github.com/fudan-generative-vision/EmoPref "GitHub") |
+| EditAnimate instruction-editing benchmark | Benchmark | arXiv 2026 | Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast | [:page_facing_up:](https://arxiv.org/abs/2612.15464 "Paper page") | [:house:](https://editanimate.github.io/ "Homepage") |
 | EasySwitch-bench | Benchmark | arXiv 2026 | EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars | [:page_facing_up:](https://arxiv.org/abs/2612.05000 "Paper page") | [:house:](https://guangyuankk.github.io/easyswitch/ "Homepage") |
 | KFCAvatar keyframe-control benchmark | Benchmark | arXiv 2026 | KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation | [:page_facing_up:](https://arxiv.org/abs/2612.03219 "Paper page") | - |
 | HumanCtrl-Bench | Benchmark | arXiv 2026 | HumanCtrl-Bench: Evaluating Controllability in Human-Centric Audiovisual Generation and Editing | [:page_facing_up:](https://arxiv.org/abs/2611.36824 "Paper page") | - |
@@ -100,6 +102,9 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| HandsInMotion | Dataset | arXiv 2026 | HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis | [:page_facing_up:](https://arxiv.org/abs/2612.16585 "Paper page") | [:house:](https://o-ikne.github.io/HandsInMotion/ "Homepage") [:octocat:](https://github.com/o-ikne/HandsInMotion "GitHub") |
+| MotionMontage | Dataset | arXiv 2026 | MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation | [:page_facing_up:](https://arxiv.org/abs/2612.13372 "Paper page") | [:house:](https://yuchy-zhao.github.io/MotionMontage/ "Homepage") |
+| MotionDelta differencing benchmark (MotionFix) | Benchmark | arXiv 2026 | 3D Human Motion Differencing | [:page_facing_up:](https://arxiv.org/abs/2612.10465 "Paper page") | [:house:](https://xusy2333.com/MotionDelta/ "Homepage") |
 | ManyBody | Dataset + Benchmark | arXiv 2026 | ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation | [:page_facing_up:](https://arxiv.org/abs/2612.00865 "Paper page") | - |
 | MinPair control benchmarks | Benchmark | arXiv 2026 | MinPair: Measured Minimal Pairs for Fine-Grained Control in Text-to-Motion Generation | [:page_facing_up:](https://arxiv.org/abs/2611.32549 "Paper page") | - |
 | RoMo Hands | Dataset + Benchmark | NeurIPS 2026 | RoMo Hands: A Large Scale Richly Organized Text to Hand Motion Dataset | [:page_facing_up:](https://arxiv.org/abs/2611.31766 "Paper page") | [:house:](https://romodataset.github.io/romo-hands/ "Homepage") [🤗](https://huggingface.co/datasets/RoMoDataset/RoMo-Hands "Hugging Face") |
@@ -168,6 +173,7 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| SportsMM | Benchmark | arXiv 2026 | SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent | [:page_facing_up:](https://arxiv.org/abs/2612.16825 "Paper page") | [:house:](https://shijiezhang-research.github.io/SportsMM-website/ "Homepage") [🤗](https://huggingface.co/datasets/seavislab/SportsMM "Hugging Face") |
 | EE4D-Stream | Dataset + Benchmark | arXiv 2026 | StreamCoach: Proactive Sports Coaching via Continuous Visual Reasoning | [:page_facing_up:](https://arxiv.org/abs/2611.32281 "Paper page") | - |
 | BasketballBench | Benchmark | arXiv 2026 | Towards Comprehensive Basketball Understanding | [:page_facing_up:](https://arxiv.org/abs/2608.23435 "Paper page") | - |
 | SoccerLens | Benchmark | arXiv 2026 | SoccerLens: Grounded Soccer Video Understanding Beyond Accuracy | [:page_facing_up:](https://arxiv.org/abs/2605.09598 "Paper page") | [:octocat:](https://github.com/IsmaelElsharkawi/SoccerLensDataset "GitHub") [:octocat:](https://github.com/IsmaelElsharkawi/SoccerExplainability "GitHub") |
@@ -190,6 +196,7 @@
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
 | CURVTON-205K | Dataset | WACV 2027 | CURVTON-205K: A Mask-Free Difficulty-Stratified Synthetic Dataset for Robust and Scalable Virtual Try-On | [:page_facing_up:](https://arxiv.org/abs/2611.24042 "Paper page") | [:house:](https://curvton2.github.io/curvton/ "Homepage") [:octocat:](https://github.com/curvton2/CURVTON_205K "GitHub") [🤗](https://huggingface.co/datasets/curvton2/curvton2 "Hugging Face") |
+| WearAct-Bench | Benchmark | arXiv 2026 | WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On | [:page_facing_up:](https://arxiv.org/abs/2612.13700 "Paper page") | [:house:](https://taobaotmall-algorithmproducts.github.io/wearact/ "Homepage") [:octocat:](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct "GitHub") [🤗](https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/WearAct-Bench "Hugging Face") [:house:](https://modelscope.cn/datasets/TaoTianGroup/WearAct-Bench "Homepage") |
 | TripVVT | Dataset | ECCV 2026 | TripVVT: A Large-Scale Triplet Dataset and a Coarse-Mask Baseline for In-the-Wild Video Virtual Try-On | [:page_facing_up:](https://arxiv.org/abs/2604.27958 "Paper page") | [:house:](https://shaodingbao.github.io/TripVVT/ "Homepage") |
 | Tstars-Tryon 1.0 | Dataset | arXiv 2026 | Tstars-Tryon 1.0: Robust and Realistic Virtual Try-On for Diverse Fashion Items | [:page_facing_up:](https://arxiv.org/abs/2604.19748 "Paper page") | [🤗](https://huggingface.co/datasets/TaobaoTmall-AlgorithmProducts/Tstars-VTON "Hugging Face") |
 | ShoeFit | Dataset | NeurIPS 2025 | ShoeFit: A New Dataset and Dual-image-stream DiT Framework for Virtual Footwear Try-On | [:page_facing_up:](https://doi.org/10.52202/085713-1088 "Paper page") | - |

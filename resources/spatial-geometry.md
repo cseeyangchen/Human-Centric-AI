@@ -28,6 +28,8 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| FootAnchor | FootAnchor: Gait-Grounded Metric Scale Refinement for Online 3D Mesh Recovery | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.11369 "Paper page") | [:house:](https://adaptivemotorcontrollab.github.io/FootAnchor/ "Homepage") [:octocat:](https://github.com/AdaptiveMotorControlLab/FootAnchor "GitHub") |
+| EgoMax3D | EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.09386 "Paper page") | [:house:](https://dongludeeplearning.github.io/EgoMax3D.html "Homepage") |
 | TachinPose-VET | TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.04906 "Paper page") | [:house:](https://tachintech.github.io/TachinPose-VET/ "Homepage") |
 | EgoM3 | EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.38950 "Paper page") | [:house:](https://shigurex.github.io/egom3/ "Homepage") |
 | MoVelo | MoVelo: World-Grounded Human Motion Recovery with Feedback from Conditional Velocity Field | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.37331 "Paper page") | [:house:](https://dali936.github.io/Movelo-page/ "Homepage") |
@@ -84,6 +86,7 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| PUG | PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars | AAAI 2027 | [:page_facing_up:](https://arxiv.org/abs/2612.14184 "Paper page") | [:octocat:](https://github.com/ZhaoxinShi-beep/PUG "GitHub") |
 | Animatable-PIFu | Animatable-PIFu: Large-scale Latent Diffusion for Animatable Reconstruction of Clothed Humans from a Single Image | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.00627 "Paper page") | - |
 | UniFoS | UniFoS: Unifying 3D Foundation Priors with Stereo Geometry for Real-Time Human Gaussian Splatting | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.37087 "Paper page") | [:house:](https://shunyuanzheng.github.io/UniFoS "Homepage") |
 | LuxAvatar | LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.34940 "Paper page") | [:house:](https://sypj-98.github.io/luxavatar/ "Homepage") |

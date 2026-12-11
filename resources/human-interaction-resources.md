@@ -78,6 +78,9 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| FORM-HOI | Dataset | arXiv 2026 | FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions | [:page_facing_up:](https://arxiv.org/abs/2612.15683 "Paper page") | [:house:](https://nvidia-isaac.github.io/FORM-HOI/ "Homepage") [🤗](https://huggingface.co/datasets/nvidia/form-hoi "Hugging Face") |
+| MT-HOI | Dataset + Benchmark | arXiv 2026 | MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction | [:page_facing_up:](https://arxiv.org/abs/2612.07365 "Paper page") | [:house:](https://gdwang08.github.io/mt-hoi/ "Homepage") |
+| GazeWAM intent-following evaluation (NymeriaPlus) | Benchmark | arXiv 2026 | GazeWAM: Intent-Aware Egocentric World Action Models | [:page_facing_up:](https://arxiv.org/abs/2612.06653 "Paper page") | [:house:](https://gazewam.github.io/ "Homepage") [:octocat:](https://github.com/facebookresearch/GazeWAM "GitHub") |
 | PhysGenHOI physical-configuration set | Dataset | arXiv 2026 | PhysGenHOI: Physics-Conditioned Hand-Object Interaction Video Generation | [:page_facing_up:](https://arxiv.org/abs/2612.02329 "Paper page") | [:house:](https://binzhuxie.github.io/PhysGenHOI/ "Homepage") |
 | LT-HOI benchmark (ParaHome) | Benchmark | NeurIPS 2026 | Long-Term Composition of Human-Object Interactions | [:page_facing_up:](https://arxiv.org/abs/2611.40241 "Paper page") | [:house:](https://gongda0e.github.io/LTHOI/ "Homepage") |
 | S3AL 3D HOI annotations | Dataset | arXiv 2026 | S3AL: Scaling 3D Hand-Object Annotation for Mesh-Free Learning | [:page_facing_up:](https://arxiv.org/abs/2611.38666 "Paper page") | [:house:](https://beingbeyond.com/research/s3al/ "Homepage") |
@@ -124,6 +127,9 @@
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
 | SATE-Bench | Benchmark | WACV 2027 | Humans in Space: Can MLLMs Construct Human-Centric Spatial Understanding via Active Exocentric Exploration? | [:page_facing_up:](https://arxiv.org/abs/2610.34149 "Paper page") | [:house:](https://gtc-gh.github.io/SATE-Bench/ "Homepage") [:octocat:](https://github.com/gtc-gh/SATE-Bench "GitHub") [🤗](https://huggingface.co/datasets/gtc-hf/SATE-Bench "Hugging Face") |
+| HSI-Hard | Benchmark | arXiv 2026 | Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory | [:page_facing_up:](https://arxiv.org/abs/2612.17158 "Paper page") | [:house:](https://pradyumnaym.github.io/dwell3r/ "Homepage") |
+| CIRCA Test-120 / Transfer-237 | Benchmark | arXiv 2026 | CIRCA: Learning Scene-Grounded Motion Agents for Long-Horizon Human-Object-Scene Interaction | [:page_facing_up:](https://arxiv.org/abs/2612.14932 "Paper page") | - |
+| Journey / Journey-SlamBench | Dataset + Benchmark | arXiv 2026 | Journey Dataset: Connecting Scenes and Motion Along a 400km Walk | [:page_facing_up:](https://arxiv.org/abs/2612.12714 "Paper page") | - |
 | InterWeave data / HOSI evaluation set | Dataset + Benchmark | arXiv 2026 | InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation | [:page_facing_up:](https://arxiv.org/abs/2612.05040 "Paper page") | [:house:](https://gaoyukang33.github.io/InterWeave.web/ "Homepage") [:octocat:](https://github.com/gaoyukang33/InterWeave "GitHub") [🤗](https://huggingface.co/datasets/gaoyukang33/InterWeave "Hugging Face") |
 | HiSpace | Benchmark | arXiv 2026 | Humans in Space: Benchmarking Dynamic Human-Grounded Spatial Reasoning | [:page_facing_up:](https://arxiv.org/abs/2612.00948 "Paper page") | [:house:](https://hispace-bench.github.io/ "Homepage") |
 | Gaze World Model gaze-shift annotations | Dataset + Benchmark | arXiv 2026 | Gaze World Model | [:page_facing_up:](https://arxiv.org/abs/2611.31836 "Paper page") | - |
@@ -146,6 +152,7 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| E3D-Online | Benchmark | arXiv 2026 | UpBeat: Learning to Move Without Looking Ahead for Streaming Co-Speech Motion Generation | [:page_facing_up:](https://arxiv.org/abs/2612.12298 "Paper page") | [:house:](https://mubtasimahasan.github.io/UpBeat/ "Homepage") [:octocat:](https://github.com/mubtasimahasan/UpBeat "GitHub") |
 | EgoReReal | Dataset + Benchmark | arXiv 2026 | RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation | [:page_facing_up:](https://arxiv.org/abs/2612.02003 "Paper page") | - |
 | InterMo speech–motion benchmark | Benchmark | arXiv 2026 | InterMo: Streaming Interactive Co-Speech Motion Generation via Speech-Motion Interleaving | [:page_facing_up:](https://arxiv.org/abs/2611.38824 "Paper page") | [:house:](https://intermo-demo.pages.dev/ "Homepage") |
 | SpatialToM | Benchmark | arXiv 2026 | SpatialToM: Modeling Multi-Agent Theory of Mind for Embodied Spatial Intelligence | [:page_facing_up:](https://arxiv.org/abs/2611.36849 "Paper page") | [:house:](https://spatialtom-bench.github.io/ "Homepage") |

@@ -28,6 +28,8 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| UpMimic | UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.17239 "Paper page") | [:house:](https://yuxuan-xue.com/upmimic/ "Homepage") |
+| PhysTune | PhysTune: Closed-Loop Physical Alignment of Autoregressive Motion Diffusion | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.10992 "Paper page") | [:house:](https://dohunn.github.io/PhysTune-page/ "Homepage") |
 | DexNDF | DexNDF: Object-Aware Geometric Dexterous Hand Priors | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.06306 "Paper page") | - |
 | MotionRelay | MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05191 "Paper page") | - |
 | TeamField | TeamField: Reinforcement Learning for Humanoid Teams with Cooperative Motion Fields | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.01924 "Paper page") | [:house:](https://jinxxo-j.github.io/TeamField/ "Homepage") |

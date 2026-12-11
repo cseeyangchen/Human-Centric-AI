@@ -57,6 +57,7 @@
 
 | Resource | Type | Venue | Paper | Paper Page | Website |
 |---|:---:|:---:|---|:---:|:---:|
+| MaxFullBody | Dataset | arXiv 2026 | EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction | [:page_facing_up:](https://arxiv.org/abs/2612.09386 "Paper page") | [:house:](https://dongludeeplearning.github.io/EgoMax3D.html "Homepage") |
 | EIHP-FastMotion / EIHP-Visibility | Dataset + Benchmark | arXiv 2026 | EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture | [:page_facing_up:](https://arxiv.org/abs/2612.06320 "Paper page") | [:house:](https://wataru823.github.io/EvEgoIMU/ "Homepage") |
 | TachinPose-VET capture set | Dataset | arXiv 2026 | TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing | [:page_facing_up:](https://arxiv.org/abs/2612.04906 "Paper page") | [:house:](https://tachintech.github.io/TachinPose-VET/ "Homepage") [🤗](https://huggingface.co/datasets/Tachin-TachinTech/TachinGlove_Pro-E "Hugging Face") |
 | EgoMyo | Dataset + Benchmark | arXiv 2026 | EgoMyo: Physical Hand State Estimation from Egocentric Video and Wrist Electromyography | [:page_facing_up:](https://arxiv.org/abs/2611.34224 "Paper page") | [:house:](https://egomyo.github.io/ "Homepage") [:octocat:](https://github.com/SunGL001/EgoMyo "GitHub") |

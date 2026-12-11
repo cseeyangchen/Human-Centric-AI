@@ -56,6 +56,9 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| ContactWM | Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.12429 "Paper page") | - |
+| TeamEgoWAM | TeamEgoWAM: A Joint World-Action Model for Egocentric Teams | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.08637 "Paper page") | - |
+| GazeWAM | GazeWAM: Intent-Aware Egocentric World Action Models | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.06653 "Paper page") | [:house:](https://gazewam.github.io/ "Homepage") [:octocat:](https://github.com/facebookresearch/GazeWAM "GitHub") |
 | SomaWAM | SomaWAM: Learning How the Body Meets the World | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.04358 "Paper page") | [:house:](https://wang-yinxi.github.io/SomaWAM/ "Homepage") |
 | EgoHandWAM | EgoHandWAM: Probing the Role of Hand Motion in Egocentric World Action Modeling | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.22151 "Paper page") | - |
 | EgoGeneralist | EgoGeneralist: Unifying Egocentric Action-Video Tasks through Video-Native Modeling | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.08477 "Paper page") | [:house:](https://www.neiljin.site/egogeneralist_page/ "Homepage") |

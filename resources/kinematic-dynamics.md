@@ -28,6 +28,13 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| MIRROR | MIRROR: Motion-Internalized Reasoning with Reciprocal On-Policy Reinforcement for Unified Motion Generation and Understanding | AAAI 2027 | [:page_facing_up:](https://arxiv.org/abs/2612.11000 "Paper page") | [:house:](https://shenwenhao01.github.io/mirror/ "Homepage") |
+| CASRA (SportsMM) | SportsMM: A Sports Multimodal Understanding Benchmark with Controller-Augmented Reasoning Agent | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.16825 "Paper page") | [:house:](https://shijiezhang-research.github.io/SportsMM-website/ "Homepage") |
+| HandsInMotion | HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.16585 "Paper page") | [:house:](https://o-ikne.github.io/HandsInMotion/ "Homepage") [:octocat:](https://github.com/o-ikne/HandsInMotion "GitHub") |
+| MontageDiT (MotionMontage) | MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.13372 "Paper page") | [:house:](https://yuchy-zhao.github.io/MotionMontage/ "Homepage") |
+| MotionDelta | 3D Human Motion Differencing | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.10465 "Paper page") | [:house:](https://xusy2333.com/MotionDelta/ "Homepage") |
+| MotionEVA | MotionEVA: Real-Time Streaming Text-to-Motion Synthesis with Empirical Variational Autoencoders | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.07664 "Paper page") | [:house:](https://highbridge75.github.io/MotionEVAPage/ "Homepage") [:octocat:](https://github.com/highbridge75/MotionEVA "GitHub") |
+| VMLA | Motion-Language Alignment Without Paired Motion-Text Supervision | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.06960 "Paper page") | [:house:](https://irajisamurai.github.io/vmla/ "Homepage") [:octocat:](https://github.com/irajisamurai/vmla-code "GitHub") |
 | EvEgoIMU | EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.06320 "Paper page") | [:house:](https://wataru823.github.io/EvEgoIMU/ "Homepage") |
 | PoseForce (ManyBody) | ManyBody: Towards Physics in Body-Aware Text-to-Motion Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.00865 "Paper page") | - |
 | HiT | HiT: Human Inertial Transformer | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.36562 "Paper page") | - |
@@ -130,6 +137,11 @@
 
 | Method | Paper | Venue | Paper Page | Website |
 |---|---|:---:|:---:|:---:|
+| EmoPref-RM | Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.16259 "Paper page") | [:octocat:](https://github.com/fudan-generative-vision/EmoPref "GitHub") |
+| EditAnimate | Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.15464 "Paper page") | [:house:](https://editanimate.github.io/ "Homepage") |
+| WearAct | WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.13700 "Paper page") | [:house:](https://taobaotmall-algorithmproducts.github.io/wearact/ "Homepage") [:octocat:](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct "GitHub") [🤗](https://huggingface.co/TaobaoTmall-AlgorithmProducts/WearAct-480p "Hugging Face") [:house:](https://modelscope.cn/models/TaoTianGroup/WearAct-480p "Homepage") |
+| EVATalk | EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.11716 "Paper page") | [:house:](https://anantarb.github.io/evatalk/ "Homepage") [:octocat:](https://github.com/anantarb/EVATalk "GitHub") |
+| MoTIF | MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.10066 "Paper page") | [:house:](https://motif-video.github.io/ "Homepage") |
 | EasySwitch | EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.05000 "Paper page") | [:house:](https://guangyuankk.github.io/easyswitch/ "Homepage") |
 | KFCAvatar | KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2612.03219 "Paper page") | - |
 | ReMoVe | ReMoVe: Refining a Video Model's Own Motion for Coherent Human Video Generation | arXiv 2026 | [:page_facing_up:](https://arxiv.org/abs/2611.18666 "Paper page") | - |
