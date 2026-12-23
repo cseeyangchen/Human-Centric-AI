@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Project page for Human-Centric Intelligence in the Era of Foundation Models: A Survey."
+      content="A TMLR survey of human-centric intelligence in the foundation-model era, organized around humans as observable subjects, dynamic actors, and situated agents."
     >
     <meta name="theme-color" content="#174944">
     <meta property="og:title" content="Human-Centric Intelligence in the Era of Foundation Models: A Survey">
     <meta
       property="og:description"
-      content="A full-spectrum survey and living resource collection for human-centric intelligence."
+      content="A systematic taxonomy of six human contexts, from visual appearance to embodied agency, with a continuously updated research collection."
     >
-    <meta property="og:image" content="../assets/teaser.png">
+    <meta property="og:image" content="https://cseeyangchen.github.io/Human-Centric-AI/assets/survey-teaser.png">
     <title>Human-Centric Intelligence in the Era of Foundation Models: A Survey</title>
     <link rel="icon" type="image/png" href="../assets/human-centric-resources-logo-v4.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,7 +23,11 @@
       rel="stylesheet"
     >
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="survey.css">
     <script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js" defer></script>
+    <script src="film/subtitles.js" defer></script>
+    <script src="title-terms.js" defer></script>
+    <script src="survey.js" defer></script>
     <script src="app.js?v=7" defer></script>
   </head>
   <body>
@@ -48,6 +52,7 @@
         </button>
 
         <nav class="header-nav" id="primary-navigation" aria-label="Primary navigation">
+          <a href="#film">Film</a>
           <a href="#abstract">Abstract</a>
           <a href="#overview">Overview</a>
           <a href="#taxonomy">Taxonomy</a>
@@ -66,6 +71,18 @@
         <div class="hero-inner">
           <div class="hero-copy">
             <h1>Human-Centric Intelligence in the<span class="title-wide-break"><br></span> Era of Foundation Models: <span>A Survey</span></h1>
+
+            <a
+              class="publication-venue"
+              href="https://openreview.net/forum?id=JtXXgOONCX"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="TMLR: Transactions on Machine Learning Research (December 2026) on OpenReview"
+            >
+              <span class="venue-prefix">Published in</span>
+              <strong>TMLR</strong>
+              <span class="venue-name">Transactions on Machine Learning Research</span>
+            </a>
 
             <div class="author-list" aria-label="Authors">
               <span><a href="https://cseeyangchen.github.io/" target="_blank" rel="noreferrer">Yang Chen</a><sup>1,&dagger;</sup></span>
@@ -106,7 +123,10 @@
             </p>
 
             <div class="hero-actions">
-              <a class="button button-primary" href="https://arxiv.org/abs/2608.18184" target="_blank" rel="noreferrer" aria-label="Read the survey PDF">
+              <a class="button film-link" href="#film" data-time="resume">
+                <i data-lucide="play" aria-hidden="true"></i> Watch film <span>4:36</span>
+              </a>
+              <a class="button button-primary" href="https://arxiv.org/abs/2608.18184" target="_blank" rel="noreferrer" aria-label="Read the survey on arXiv">
                 <i data-lucide="file-text" aria-hidden="true"></i>
                 PDF
               </a>
@@ -160,7 +180,7 @@
                   <span class="evolution-label evolution-label-one"><strong>01</strong> Observable Subjects</span>
                   <span class="evolution-label evolution-label-two"><strong>02</strong> Dynamic Actors</span>
                   <span class="evolution-label evolution-label-three"><strong>03</strong> Situated Agents</span>
-                  <span class="evolution-label evolution-label-four"><strong>04</strong> Full Context Spectrum</span>
+                  <span class="evolution-label evolution-label-four"><strong>04</strong> Human Context Taxonomy</span>
                 </div>
 
                 <div class="evolution-progress" role="group" aria-label="Choose an animation stage">
@@ -192,9 +212,9 @@
                     class="evolution-progress-four"
                     type="button"
                     data-evolution-step="3"
-                    aria-label="Show Full Context Spectrum"
+                    aria-label="Show Human Context Taxonomy"
                     aria-pressed="false"
-                    title="Full Context Spectrum"
+                    title="Human Context Taxonomy"
                   ></button>
                 </div>
               </div>
@@ -209,15 +229,56 @@
 
       <div class="article-layout">
         <article class="survey-article" id="article">
+          <section id="film" aria-labelledby="film-title">
+            <h2 id="film-title">Survey Film</h2>
+            <div class="film-layout">
+              <div class="film-screen">
+                <div class="film-stage">
+                  <video id="survey-film" width="1920" height="1080" controls playsinline preload="none"
+                    poster="film/cover.jpg" src="film/survey.mp4" aria-label="Human-Centric Intelligence in the Era of Foundation Models: A Survey">
+                    <a href="film/survey.mp4">Watch the survey film</a>
+                  </video>
+                  <button type="button" class="play-cover" data-time="resume" aria-label="Play the survey film" hidden>
+                    <i data-lucide="play" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <div class="film-subtitles" hidden></div>
+                <div class="film-bar">
+                  <div class="captions" role="group" aria-label="Subtitles">
+                    <i data-lucide="captions" aria-hidden="true"></i>
+                    <button type="button" data-language="" aria-pressed="true">Off</button>
+                    <button type="button" data-language="en" aria-pressed="false">English</button>
+                    <button type="button" data-language="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+                  </div>
+                  <a href="film/credits.md" target="_blank" rel="noreferrer">Credits <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+                </div>
+                <p class="film-error" hidden>Playback unavailable. <a href="film/survey.mp4">Open the video file</a></p>
+                <a id="film-return" hidden><i data-lucide="arrow-down" aria-hidden="true"></i><span></span></a>
+              </div>
+              <div class="film-index">
+                <h3>Chapters <span>04:36</span></h3>
+                <ol>
+                  <li><button type="button" data-time="0" aria-current="true"><span>00:00</span>Humans at the heart of AI<i data-lucide="play" aria-hidden="true"></i></button></li>
+                  <li><button type="button" data-time="28"><span>00:28</span>A fragmented field<i data-lucide="play" aria-hidden="true"></i></button></li>
+                  <li><button type="button" data-time="62"><span>01:02</span>Human Context Taxonomy<i data-lucide="play" aria-hidden="true"></i></button></li>
+                  <li><button type="button" data-time="94"><span>01:34</span>Six levels of context<i data-lucide="play" aria-hidden="true"></i></button></li>
+                  <li><button type="button" data-time="166"><span>02:46</span>Methods and shifting focus<i data-lucide="play" aria-hidden="true"></i></button></li>
+                  <li><button type="button" data-time="218"><span>03:38</span>Resources and frontiers<i data-lucide="play" aria-hidden="true"></i></button></li>
+                  <li><button type="button" data-time="247"><span>04:07</span>Join the community<i data-lucide="play" aria-hidden="true"></i></button></li>
+                </ol>
+              </div>
+            </div>
+          </section>
+
           <section id="abstract">
-            <h2>Human-centric intelligence across the full context spectrum</h2>
+            <h2>A systematic view of human-centric intelligence</h2>
             <p class="abstract">
               Human-centric intelligence is evolving in the foundation-model era, with growing emphasis on scale,
               transferability, and general-purpose modeling. Yet it has not fully integrated with foundation models to achieve
               the comparable progress seen in them. More importantly, recent advances across this broad landscape remain
               fragmented across tasks, modalities, and research communities, leaving their intrinsic conceptual and
               methodological connections unclear. To bridge these divides and rethink human-centric intelligence in the
-              foundation-model era, we introduce a <strong>full-spectrum human context taxonomy</strong> that integrates six
+              foundation-model era, we introduce a <strong>systematic human context taxonomy</strong> that integrates six
               interconnected levels by viewing humans as <strong>observable subjects</strong> through visual appearance and
               spatial geometry, as <strong>dynamic actors</strong> through kinematic dynamics and interaction modeling, and as
               <strong>situated agents</strong> through world simulation and embodied agency. We next present the methodological
@@ -230,63 +291,139 @@
               human-centric AI literature and resources on our project page.
             </p>
             <figure class="wide-figure">
-              <img
-                src="../assets/survey-teaser.png"
-                alt="Outline of the survey from human context and methodological foundations to evaluation and future directions"
-                width="1628"
-                height="419"
-                loading="lazy"
-                decoding="async"
-              >
+              <a href="../assets/survey-teaser.png" target="_blank" rel="noreferrer">
+                <img
+                  src="../assets/survey-teaser.png"
+                  alt="Survey roadmap from the six human contexts through methodological foundations, methods, evaluation, and future directions"
+                  width="2340"
+                  height="585"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
             </figure>
           </section>
 
           <section id="overview">
             <h2>Survey Overview</h2>
             <p>
-              Human-centric intelligence concerns how computational systems characterize humans, connect knowledge across
-              human contexts, and transform that knowledge into useful capabilities. Existing surveys typically organize
-              this landscape around individual tasks, leaving the relationships among different human contexts and their
-              methodological evolution in the foundation-model era largely unexplored. This survey instead connects these
-              contexts across a progressive expansion from visible and structural properties to temporal behavior,
-              interaction, world evolution, and executable action.
+              How should we classify a model that can both describe a movement and generate it?
+              Rather than start with the task or the input, we ask <strong>what human context the model
+              primarily captures</strong>. We focus on humans as physical beings in their environments,
+              from the details of a face to the actions a robot can learn by watching a person.
+              Our review covers human-centric foundation models as well as methods that adapt pretrained
+              models or learn shared representations across tasks and modalities.
             </p>
-            <figure class="wide-figure">
-              <img
-                src="../assets/survey-overview.png"
-                alt="Full-spectrum overview of the six human context levels"
-                width="1985"
-                height="662"
-                loading="lazy"
-                decoding="async"
-              >
-            </figure>
-            <p>
-              Our scope covers methods that characterize humans as <strong>observable subjects</strong>,
-              <strong>dynamic actors</strong>, and <strong>situated agents</strong>. It includes both human-specialized
-              foundation models and recent methods that reflect the broader foundation-era shift through scalable learning,
-              reusable pretraining, multimodal interfaces, cross-task generalization, or transferable human priors. Broader
-              topics such as human-computer interaction, human-oriented language modeling, and policy studies of
-              human-centered AI fall outside this scope.
-            </p>
+            <div class="evidence" hidden>
+              <section class="study word-study" id="vocabulary" aria-labelledby="word-heading">
+                <div class="study-copy">
+                  <a class="scene-link" href="#film" data-time="40"><i data-lucide="circle-play" aria-hidden="true"></i> 00:40 &middot; Figure 2d</a>
+                  <h3 id="word-heading">392 papers, a shared vocabulary</h3>
+                  <p>Words like <em>motion</em> appear across research communities. A title alone may not tell us whether a model recognizes an action, animates a character, or controls a humanoid.</p>
+                  <p>We reviewed <strong>236 method papers</strong>, mainly from 2024 through August 2026, and <strong>164 dataset and benchmark papers</strong> dating back to 2021. Eight papers contribute to both.</p>
+                  <label class="keyword-search">
+                    <i data-lucide="search" aria-hidden="true"></i>
+                    <input type="search" id="term-query" aria-label="Search title keywords" placeholder="Search title keywords" autocomplete="off">
+                    <output for="term-query" id="term-count" aria-live="polite"></output>
+                  </label>
+                  <div class="term-matches" aria-label="Title keywords"></div>
+                </div>
+                <div class="word-figure">
+                  <svg id="cloud" role="img" viewBox="0 0 13600 17000" aria-label="A human silhouette formed from 1,039 terms in the titles of the surveyed papers. Human, video, motion, generation and interaction stand out."></svg>
+                  <span class="term-tooltip" hidden></span>
+                </div>
+              </section>
+
+              <section class="study overlap-study" id="comparison" aria-labelledby="overlap-heading">
+                <div class="study-copy">
+                  <a class="scene-link" href="#film" data-time="85"><i data-lucide="circle-play" aria-hidden="true"></i> 01:25 &middot; Figure 2a</a>
+                  <h3 id="overlap-heading">Which categories share fewer keywords?</h3>
+                  <p>We compared the most frequent title keywords in each pair of categories. Grouping methods by human context yielded the lowest average overlap at all four cutoffs.</p>
+                  <div class="cutoff">
+                    <span>Top keywords</span>
+                    <div class="switch" role="group" aria-label="Top keywords per category">
+                      <button type="button" aria-pressed="true">10</button>
+                      <button type="button" aria-pressed="false">15</button>
+                      <button type="button" aria-pressed="false">20</button>
+                      <button type="button" aria-pressed="false">25</button>
+                    </div>
+                  </div>
+                  <dl class="overlap-values" aria-live="polite" aria-atomic="true"></dl>
+                </div>
+                <div class="overlap-figure">
+                  <span class="axis-title">Mean pairwise keyword overlap</span>
+                  <svg id="overlap-chart" viewBox="0 0 500 280" role="img" aria-label="Title keyword overlap by classification scheme, for the top 10, 15, 20 and 25 keywords per category."></svg>
+                </div>
+              </section>
+
+              <section class="study trend-study" id="trends" aria-labelledby="trend-heading">
+                <div class="study-copy">
+                  <a class="scene-link" href="#film" data-time="186"><i data-lucide="circle-play" aria-hidden="true"></i> 03:06 &middot; Figure 2b</a>
+                  <h3 id="trend-heading">From seeing people to acting in the world</h3>
+                  <p>World simulation and embodied agency grew from <strong>10.5%</strong> of surveyed methods in 2024 to <strong>33.3%</strong> in January&ndash;August 2026. Including interaction modeling brings the latter share to 54.3%.</p>
+                  <div class="focus-groups switch" role="group" aria-label="Highlight groups of levels">
+                    <button type="button" data-levels="012345" aria-pressed="true">All levels</button>
+                    <button type="button" data-levels="45" aria-pressed="false">V + VI</button>
+                    <button type="button" data-levels="345" aria-pressed="false">IV + V + VI</button>
+                  </div>
+                  <div class="context-legend" role="group" aria-label="Highlight one human context"></div>
+                </div>
+                <div class="trend-figure">
+                  <span class="axis-title">Share of surveyed method papers</span>
+                  <svg id="trend-chart" viewBox="0 0 520 307" role="img" aria-label="Annual composition of the 236 method papers by primary context. For 2026, only January through August is included."></svg>
+                  <div class="trend-values" aria-live="polite" aria-atomic="true"></div>
+                </div>
+              </section>
+            </div>
+            <noscript>
+              <img src="../assets/survey-literature.png" alt="Literature statistics and taxonomy comparison">
+            </noscript>
+            <div class="study-links">
+              <a href="https://github.com/cseeyangchen/Human-Centric-AI/blob/main/resources/awesome-human-centric-ai-survey-resources.md" target="_blank" rel="noreferrer">
+                <i data-lucide="github" aria-hidden="true"></i> Explore the updated paper collection
+              </a>
+              <a href="../assets/survey-literature.png" target="_blank" rel="noreferrer">
+                <i data-lucide="expand" aria-hidden="true"></i> Original Figure 2
+              </a>
+            </div>
           </section>
 
           <section id="taxonomy">
             <h2>Human Context Taxonomy</h2>
             <p>
-              We organize the literature according to its primary human context rather than a single architecture,
-              modality, or application. Three complementary perspectives integrate the six interconnected levels.
+              A human context describes what a model aims to capture about people. We distinguish six interconnected
+              levels across three perspectives: humans as <strong>observable subjects</strong>,
+              <strong>dynamic actors</strong>, and <strong>situated agents</strong>.
             </p>
-
+            <figure class="wide-figure">
+              <a href="../assets/human-context-taxonomy.png" target="_blank" rel="noreferrer">
+                <img
+                  src="../assets/human-context-taxonomy.png"
+                  alt="Six levels of human modeling: visual appearance, spatial geometry, kinematic dynamics, interaction modeling, world simulation, and embodied agency"
+                  width="2340"
+                  height="730"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
+            </figure>
+            <p>
+              A method can span several contexts. We assign it a <strong>primary level</strong> based on its problem
+              formulation, main contribution, and evaluation objectives. We discuss it at that level and record
+              a secondary context in the comparison tables where applicable. The 15 research directions below follow
+              Sections 4&ndash;6 of the survey.
+            </p>
             <figure class="wide-figure taxonomy-figure">
-              <img
-                src="../assets/human-context-tasks.png"
-                alt="Representative task families and selected works across the six human context levels"
-                width="1929"
-                height="687"
-                loading="lazy"
-                decoding="async"
-              >
+              <a href="../assets/human-context-tasks.png" target="_blank" rel="noreferrer">
+                <img
+                  src="../assets/human-context-tasks.png"
+                  alt="Representative task families and selected works organized by perspective and human context"
+                  width="2340"
+                  height="835"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </a>
             </figure>
 
             <section class="perspective-group" aria-labelledby="observable-subjects-heading">
@@ -296,10 +433,9 @@
                   <h3 id="observable-subjects-heading">Observable Subjects</h3>
                 </div>
                 <p>
-                  Observable subjects concern properties that can be perceived from visual evidence or recovered as explicit
-                  body structure. <strong>Visual appearance</strong> focuses on image-space characteristics, while
-                  <strong>spatial geometry</strong> makes the organization of the body explicit in two-dimensional or
-                  three-dimensional space.
+                  The same image can tell us what a person looks like and how their body is positioned.
+                  <strong>Visual appearance</strong> describes what is visible in the image, while
+                  <strong>spatial geometry</strong> represents the structure of the body explicitly.
                 </p>
               </header>
 
@@ -311,19 +447,19 @@
                   </header>
                   <div class="level-scope">
                     <div class="card-section-label"><i data-lucide="focus" aria-hidden="true"></i><span>Conceptual Scope</span></div>
-                    <p>Visual appearance focuses on visible human characteristics in images and videos, ranging from low-level body and surface cues to identity-bearing attributes and controllable appearance.</p>
+                    <p>Visual appearance concerns how models perceive, distinguish, and synthesize visible human characteristics, from body contours to facial features that help identify a person.</p>
                   </div>
                   <div class="level-tasks">
-                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Representative Task Families</span></div>
+                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Methods in the Survey</span></div>
                     <ul class="task-chips">
-                      <li>Generalist human perception</li>
-                      <li>Discriminative identity understanding</li>
-                      <li>Controllable human generation</li>
+                      <li><a href="#film" data-time="94"><i data-lucide="play" aria-hidden="true"></i>Generalist Human Perception</a></li>
+                      <li><a href="#film" data-time="98"><i data-lucide="play" aria-hidden="true"></i>Discriminative Identity Understanding</a></li>
+                      <li><a href="#film" data-time="102"><i data-lucide="play" aria-hidden="true"></i>Controllable Human Generation</a></li>
                     </ul>
                   </div>
                   <aside class="era-note">
                     <div class="trajectory-label"><i data-lucide="trending-up" aria-hidden="true"></i><strong>Foundation-Era Trajectory</strong></div>
-                    <p>Human-specialized data, multimodal query interfaces, and shared backbones are connecting perception, identity understanding, and controllable generation within more reusable systems.</p>
+                    <p>Pretraining on large collections of human images lets one backbone support multiple perception tasks. Multimodal models also let users search for people or edit their appearance with text and images.</p>
                   </aside>
                 </article>
 
@@ -334,18 +470,18 @@
                   </header>
                   <div class="level-scope">
                     <div class="card-section-label"><i data-lucide="focus" aria-hidden="true"></i><span>Conceptual Scope</span></div>
-                    <p>Spatial geometry moves beyond image-space characteristics to capture pose, shape, surface geometry, and spatial correspondence that remain meaningful across viewpoints.</p>
+                    <p>Spatial geometry describes how the body occupies 3D space. Joint positions capture pose, while meshes represent body shape and corresponding surface points across views.</p>
                   </div>
                   <div class="level-tasks">
-                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Representative Task Families</span></div>
+                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Methods in the Survey</span></div>
                     <ul class="task-chips">
-                      <li>Structured geometry modeling</li>
-                      <li>Renderable avatar modeling</li>
+                      <li><a href="#film" data-time="106"><i data-lucide="play" aria-hidden="true"></i>Structured Geometry Modeling</a></li>
+                      <li><a href="#film" data-time="112"><i data-lucide="play" aria-hidden="true"></i>Renderable Avatar Modeling</a></li>
                     </ul>
                   </div>
                   <aside class="era-note">
                     <div class="trajectory-label"><i data-lucide="trending-up" aria-hidden="true"></i><strong>Foundation-Era Trajectory</strong></div>
-                    <p>Scalable human priors, feed-forward reconstruction, and semantic interfaces are linking geometric recovery with reasoning, generation, animation, and rendering.</p>
+                    <p>Feed-forward models use learned body priors to reconstruct animatable avatars from as little as one image. Multimodal models also let users describe and edit 3D poses in natural language.</p>
                   </aside>
                 </article>
               </div>
@@ -358,10 +494,9 @@
                   <h3 id="dynamic-actors-heading">Dynamic Actors</h3>
                 </div>
                 <p>
-                  Dynamic actors extend human-centric intelligence from observable states to behavior over time.
-                  <strong>Kinematic dynamics</strong> models the intrinsic temporal evolution of the body, whereas
-                  <strong>interaction modeling</strong> treats objects, scenes, and other people as integral components of
-                  human behavior.
+                  <strong>Kinematic dynamics</strong> describes how the body moves over time.
+                  <strong>Interaction modeling</strong> asks how that movement depends on an object, the surrounding
+                  scene, or another person.
                 </p>
               </header>
 
@@ -373,18 +508,19 @@
                   </header>
                   <div class="level-scope">
                     <div class="card-section-label"><i data-lucide="focus" aria-hidden="true"></i><span>Conceptual Scope</span></div>
-                    <p>Kinematic dynamics models humans as temporally evolving subjects through structured motion sequences, sensory measurements, and photorealistic videos.</p>
+                    <p>Kinematic dynamics captures how body parts coordinate over time. Motion sequences, videos, and sensor signals can reveal what someone is doing or guide the synthesis of new movements.</p>
                   </div>
                   <div class="level-tasks">
-                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Representative Task Families</span></div>
+                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Methods in the Survey</span></div>
                     <ul class="task-chips">
-                      <li>Scalable motion modeling</li>
-                      <li>Human video animation</li>
+                      <li><a href="#film" data-time="118"><i data-lucide="play" aria-hidden="true"></i>Scalable Motion Modeling</a></li>
+                      <li><a href="#film" data-time="122"><i data-lucide="play" aria-hidden="true"></i>Human Action Understanding</a></li>
+                      <li><a href="#film" data-time="126"><i data-lucide="play" aria-hidden="true"></i>Human Video Animation</a></li>
                     </ul>
                   </div>
                   <aside class="era-note">
                     <div class="trajectory-label"><i data-lucide="trending-up" aria-hidden="true"></i><strong>Foundation-Era Trajectory</strong></div>
-                    <p>Large motion and video corpora, language-aligned interfaces, and pretrained generators increasingly connect motion understanding, generation, editing, and animation.</p>
+                    <p>Motion models generate and edit movement from text. Multimodal models interpret actions from video and sensor data, while video generators animate a person without changing their appearance.</p>
                   </aside>
                 </article>
 
@@ -395,19 +531,19 @@
                   </header>
                   <div class="level-scope">
                     <div class="card-section-label"><i data-lucide="focus" aria-hidden="true"></i><span>Conceptual Scope</span></div>
-                    <p>Interaction modeling represents humans as relational participants whose behavior is jointly shaped by contact, object affordances, scene constraints, and communicative intent.</p>
+                    <p>Interaction modeling captures the relationships that make behavior possible or meaningful, from how a hand contacts a tool to how one speaker responds to another.</p>
                   </div>
                   <div class="level-tasks">
-                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Representative Task Families</span></div>
+                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Methods in the Survey</span></div>
                     <ul class="task-chips">
-                      <li>Human-object interaction</li>
-                      <li>Human-scene interaction</li>
-                      <li>Social interaction</li>
+                      <li><a href="#film" data-time="130"><i data-lucide="play" aria-hidden="true"></i>Human-Object Interaction</a></li>
+                      <li><a href="#film" data-time="134"><i data-lucide="play" aria-hidden="true"></i>Human-Scene Interaction</a></li>
+                      <li><a href="#film" data-time="138"><i data-lucide="play" aria-hidden="true"></i>Social Interaction</a></li>
                     </ul>
                   </div>
                   <aside class="era-note">
                     <div class="trajectory-label"><i data-lucide="trending-up" aria-hidden="true"></i><strong>Foundation-Era Trajectory</strong></div>
-                    <p>Multimodal and generative priors are enabling more unified and open-ended interfaces, while physical compatibility and social coordination remain essential sources of grounding.</p>
+                    <p>Multimodal models increasingly interpret and generate interactions within one system. Plausible behavior still depends on accurate physical contact and, in social settings, coordination between participants.</p>
                   </aside>
                 </article>
               </div>
@@ -420,10 +556,8 @@
                   <h3 id="situated-agents-heading">Situated Agents</h3>
                 </div>
                 <p>
-                  Situated agents connect human behavior with changing environments and executable capabilities.
-                  <strong>World simulation</strong> models how actions and world states evolve together, while
-                  <strong>embodied agency</strong> converts human knowledge and experience into physically or operationally
-                  executable behavior.
+                  <strong>World simulation</strong> predicts how an environment will change in response to an action.
+                  <strong>Embodied agency</strong> draws on human experience to learn how to carry out that action.
                 </p>
               </header>
 
@@ -435,18 +569,18 @@
                   </header>
                   <div class="level-scope">
                     <div class="card-section-label"><i data-lucide="focus" aria-hidden="true"></i><span>Conceptual Scope</span></div>
-                    <p>World simulation models how human actions, observations, and surrounding states co-develop, supporting future generation, consequence prediction, simulation, and planning.</p>
+                    <p>World simulation models how actions and environments evolve together. First-person video links what people do to the changes they observe.</p>
                   </div>
                   <div class="level-tasks">
-                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Representative Task Families</span></div>
+                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Methods in the Survey</span></div>
                     <ul class="task-chips">
-                      <li>Human-centered world generation</li>
-                      <li>Actionable world planning</li>
+                      <li><a href="#film" data-time="142"><i data-lucide="play" aria-hidden="true"></i>Human-Centered World Generation</a></li>
+                      <li><a href="#film" data-time="148"><i data-lucide="play" aria-hidden="true"></i>Actionable World Planning</a></li>
                     </ul>
                   </div>
                   <aside class="era-note">
                     <div class="trajectory-label"><i data-lucide="trending-up" aria-hidden="true"></i><strong>Foundation-Era Trajectory</strong></div>
-                    <p>Pretrained video generators and predictive world models are moving beyond passive synthesis toward action-conditioned simulators connected to decision making.</p>
+                    <p>Pretrained video models can simulate a first-person view conditioned on body motion. Predictive world models can compare the consequences of candidate actions to guide planning.</p>
                   </aside>
                 </article>
 
@@ -457,18 +591,18 @@
                   </header>
                   <div class="level-scope">
                     <div class="card-section-label"><i data-lucide="focus" aria-hidden="true"></i><span>Conceptual Scope</span></div>
-                    <p>Embodied agency transforms human motion, demonstrations, videos, and interaction experience into behavior that can be physically or operationally executed.</p>
+                    <p>Embodied agency concerns skills an agent can execute. Human demonstrations can teach a humanoid to track whole-body motion or help a robot learn to manipulate objects.</p>
                   </div>
                   <div class="level-tasks">
-                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Representative Task Families</span></div>
+                    <div class="card-section-label"><i data-lucide="list" aria-hidden="true"></i><span>Methods in the Survey</span></div>
                     <ul class="task-chips">
-                      <li>Generalist humanoid control</li>
-                      <li>Human-to-agent skill transfer</li>
+                      <li><a href="#film" data-time="154"><i data-lucide="play" aria-hidden="true"></i>Generalist Humanoid Control</a></li>
+                      <li><a href="#film" data-time="160"><i data-lucide="play" aria-hidden="true"></i>Human-to-Agent Skill Transfer</a></li>
                     </ul>
                   </div>
                   <aside class="era-note">
                     <div class="trajectory-label"><i data-lucide="trending-up" aria-hidden="true"></i><strong>Foundation-Era Trajectory</strong></div>
-                    <p>Large-scale human experience and increasingly generalist control policies are opening new pathways for transfer across tasks and embodiments.</p>
+                    <p>Pretraining on human videos helps control policies transfer skills across tasks. To execute those skills reliably, a robot must adapt human movements to its own body and physical limits.</p>
                   </aside>
                 </article>
               </div>
@@ -495,8 +629,10 @@
               <pre class="citation-code"><code id="citation-text">@article{chen2026humancentricAI,
   title={Human-Centric Intelligence in the Era of Foundation Models: A Survey},
   author={Chen, Yang and Wang, Tianqi and Jiang, Xiaorui and Man, Yilei and Shao, Yihua and Liu, Mengyuan and Chen, Zhi and Cao, Xiaofeng and Zhao, Qibin and Liu, Chi Harold and Zomaya, Albert Y and Sebe, Nicu and Zhou, Jingren and Tao, Dacheng and Guo, Song and Guo, Jingcai},
-  journal={arXiv preprint arXiv:2608.18184},
-  year={2026}
+  journal={Transactions on Machine Learning Research},
+  year={2026},
+  month=dec,
+  url={https://openreview.net/forum?id=JtXXgOONCX}
 }</code></pre>
               <span class="visually-hidden" id="citation-copy-status" aria-live="polite"></span>
             </div>

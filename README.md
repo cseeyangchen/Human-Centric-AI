@@ -11,6 +11,7 @@
   <a href="https://github.com/cseeyangchen/Human-Centric-AI/commits/main"><img src="https://img.shields.io/github/last-commit/cseeyangchen/Human-Centric-AI?label=Last%20updated&color=64748b" alt="Last updated"></a>
   <br>
   <a href="https://cseeyangchen.github.io/Human-Centric-AI/homepage/"><img src="https://img.shields.io/badge/Homepage-2f766f?logo=homeassistant&logoColor=white" alt="Homepage"></a>
+  <a href="https://cseeyangchen.github.io/Human-Centric-AI/homepage/#film"><img src="https://img.shields.io/badge/%E2%96%B6%20Watch%20Film-4%3A36-b85432" alt="Watch the survey film (4:36)"></a>
   <a href="https://jmlr.org/tmlr/"><img src="https://img.shields.io/badge/TMLR-Accepted-16834d" alt="TMLR Accepted"></a>
   <a href="https://arxiv.org/abs/2608.18184"><img src="https://img.shields.io/badge/arXiv-Survey-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
   <a href="https://huggingface.co/papers/2608.18184"><img src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face Paper"></a>
