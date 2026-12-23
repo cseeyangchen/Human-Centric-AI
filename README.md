@@ -2,7 +2,19 @@
 
 <p align="center"><strong>An open, community-driven hub for human-centric AI.</strong></p>
 
-<p align="center"><a href="https://awesome.re"><img src="https://img.shields.io/badge/Awesome-fc60a8?logo=awesomelists&logoColor=white" alt="Awesome"></a> <a href="https://cseeyangchen.github.io/Human-Centric-AI/homepage/"><img src="https://img.shields.io/badge/Homepage-2f766f?logo=homeassistant&logoColor=white" alt="Homepage"></a> <img src="https://komarev.com/ghpvc/?username=cseeyangchen-Human-Centric-AI&label=Visitors&color=2563eb&style=flat" alt="Visitors"> <a href="https://github.com/cseeyangchen/Human-Centric-AI"><img src="https://img.shields.io/github/stars/cseeyangchen/Human-Centric-AI?label=Stars&logo=github&color=f59e0b" alt="Stars"></a> <a href="https://github.com/cseeyangchen/Human-Centric-AI/forks"><img src="https://img.shields.io/github/forks/cseeyangchen/Human-Centric-AI?label=Forks&logo=github&color=0f766e" alt="Forks"></a> <a href="https://arxiv.org/abs/2608.18184"><img src="https://img.shields.io/badge/arXiv-Survey-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a> <a href="https://huggingface.co/papers/2608.18184"><img src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face Paper"></a> <a href="https://github.com/cseeyangchen/Human-Centric-AI/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a> <a href="https://github.com/cseeyangchen/Human-Centric-AI/commits/main"><img src="https://img.shields.io/github/last-commit/cseeyangchen/Human-Centric-AI?label=Last%20updated&color=64748b" alt="Last updated"></a></p>
+<p align="center">
+  <a href="https://awesome.re"><img src="https://img.shields.io/badge/Awesome-fc60a8?logo=awesomelists&logoColor=white" alt="Awesome"></a>
+  <img src="https://komarev.com/ghpvc/?username=cseeyangchen-Human-Centric-AI&label=Visitors&color=2563eb&style=flat" alt="Visitors">
+  <a href="https://github.com/cseeyangchen/Human-Centric-AI"><img src="https://img.shields.io/github/stars/cseeyangchen/Human-Centric-AI?label=Stars&logo=github&color=f59e0b" alt="Stars"></a>
+  <a href="https://github.com/cseeyangchen/Human-Centric-AI/forks"><img src="https://img.shields.io/github/forks/cseeyangchen/Human-Centric-AI?label=Forks&logo=github&color=0f766e" alt="Forks"></a>
+  <a href="https://github.com/cseeyangchen/Human-Centric-AI/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
+  <a href="https://github.com/cseeyangchen/Human-Centric-AI/commits/main"><img src="https://img.shields.io/github/last-commit/cseeyangchen/Human-Centric-AI?label=Last%20updated&color=64748b" alt="Last updated"></a>
+  <br>
+  <a href="https://cseeyangchen.github.io/Human-Centric-AI/homepage/"><img src="https://img.shields.io/badge/Homepage-2f766f?logo=homeassistant&logoColor=white" alt="Homepage"></a>
+  <a href="https://jmlr.org/tmlr/"><img src="https://img.shields.io/badge/TMLR-Accepted-16834d" alt="TMLR Accepted"></a>
+  <a href="https://arxiv.org/abs/2608.18184"><img src="https://img.shields.io/badge/arXiv-Survey-B31B1B?logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2608.18184"><img src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?logo=huggingface&logoColor=black" alt="Hugging Face Paper"></a>
+</p>
 
 <p align="center">
   <img src="assets/survey-overview.png" width="100%" alt="Overview of Human-Centric Intelligence in the Era of Foundation Models">
@@ -17,6 +29,7 @@ Human-Centric AI Resources is an open and evolving hub that brings together acad
 
 ## 📢 News
 
+- **2026-12-23:** Our [survey](https://arxiv.org/abs/2608.18184) has been accepted for publication in **[Transactions on Machine Learning Research (TMLR)](https://jmlr.org/tmlr/)**.
 - **2026-09-06:** Our work was featured by **机器之心**: [从「看见人」到「行动如人」：基础模型时代的Human-Centric AI全谱系综述](https://mp.weixin.qq.com/s/GysggxpcIm-obiOj7GAqbA).
 - **2026-08-10:** Our [project homepage](https://cseeyangchen.github.io/Human-Centric-AI/homepage/) is now live.
 - **2026-08-08:** First resource release.
